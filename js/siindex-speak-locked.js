@@ -53,7 +53,7 @@
       w: ['Mobile wallet readiness for the Cook Islands is not yet confirmed.'],
       s: ['Mobile wallet readiness for the Cook Islands is not yet confirmed.'] },
     // Honest-status sentences, as written on the static Government & PM Q&A page and in the living public knowledge.
-    { id: 'G1', re: /\baccounts?\b|domain issuance|issue (a )?domain|what (is|are) not live|not live/,
+    { id: 'G1', re: /\baccounts?\b|domain issuance|issue (a )?domain|what (is|are) not live|not live|yourname|free domain|web3 domain/,
       w: ['Accounts, wallets, payments and domain issuance are not live.'],
       s: ['Accounts, wallets, payments and domain issuance are not live.'] },
     { id: 'G2', re: /registration|registered|incorporat|certificate/,
@@ -67,7 +67,20 @@
       s: ['We do not claim live banking or payments today.'] },
     { id: 'G5', re: /who (is|are) siindex|what is siindex|are you (an? )?(ai|artificial|synthetic)|artificial intelligence|synthetic intelligence|pqsi|pronounce|sinn? ?dex/,
       w: ['Synthetic Intelligence for IN$DEX (PQSI). Spoken Sin-dex. Not artificial intelligence.'],
-      s: ['Synthetic Intelligence for Index, P Q S I. Spoken Sin-dex. Not artificial intelligence.'] }
+      s: ['Synthetic Intelligence for Index, P Q S I. Spoken Sin-dex. Not artificial intelligence.'] },
+    // Added missing use cases using only exact existing wording from Government Q&A and public materials.
+    { id: 'G6', re: /company name|what is the company|image nation|legal name/,
+      w: ['Brand IN$DEX. When asked: Image Nation DEX · Image Nation Decentralised Exchange.'],
+      s: ['Brand Index. When asked: Image Nation DEX, Image Nation Decentralised Exchange.'] },
+    { id: 'G7', re: /automated|automation|is the system automated|sub.?agents|swarm/,
+      w: ['Automated with AJ approval on every material task.'],
+      s: ['Automated with AJ approval on every material task.'] },
+    { id: 'G8', re: /economy|beyond tourism|help the economy|education|academy/,
+      w: ['Continuous research, in-nation education paths, identity tools when live, transparent status labels, and operations under AJ approval. We do not claim live banking or payments today.'],
+      s: ['Continuous research, in-nation education paths, identity tools when live, transparent status labels, and operations under AJ approval. We do not claim live banking or payments today.'] },
+    { id: 'G9', re: /centralized|centralised|why not (central|payment apps)|solana.?native/,
+      w: ['Solana-native doctrine only. Centralized onramps are out of programme.'],
+      s: ['Solana-native doctrine only. Centralized onramps are out of programme.'] }
   ];
 
   // Pill demo questions pass through untouched.
