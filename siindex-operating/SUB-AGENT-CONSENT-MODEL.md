@@ -33,9 +33,12 @@ No sub-agent holds standing Supabase, Cloudflare, or SMSGlobal credentials with 
 The queue lives in the siindex-operating folder as dated entries, one file per request, named YYYY-MM-DD-short-slug.md. Each entry records:
 
 - Date and time, area, requesting sub-agent.
+- Hash of output shown to Arthur (sha256 of the exact consent notification text). Required for every new entry.
 - Proposed change, before values, after values.
 - Arthur's answer (yes or no) and the time of the answer.
 - Read-back result after execution, if approved.
+
+An entry filed without the hash of output shown to Arthur is incomplete and must not be executed.
 
 Entries are not deleted. A declined request stays in the queue with the answer recorded.
 
