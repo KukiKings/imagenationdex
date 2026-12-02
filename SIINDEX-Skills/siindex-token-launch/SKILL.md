@@ -135,7 +135,7 @@ Run all 7 checks. Every check must pass before proceeding.
 ---
 
 ### CHECK 7 — Legal & Community
-- [ ] Jurisdiction review completed (Australia: AUSTRAC/ASIC status)
+- [ ] Jurisdiction review completed (Cook Islands: INDEX LIMITED registration in progress)
 - [ ] Community notified of mint date (waitlist email sent, social posts scheduled)
 - [ ] MemeDAO governance wallet initialised (first governance vote ready to go post-mint)
 - [ ] genesis-offer.html and buy-indx.html updated with live Stripe PK and real PayID

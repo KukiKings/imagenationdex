@@ -1,6 +1,6 @@
 ---
 name: pqsi-compliance
-description: "SIINDEX PQSI Compliance — AML/KYC monitoring, transaction surveillance, jurisdiction flags, regulatory reporting, and compliance event logging for the IN$DEX Sovereign Network. Invoke when screening transactions for AML/CFT risk, generating regulatory reports, checking jurisdiction compliance, monitoring high-risk activity patterns, or logging compliance events. Triggers: 'compliance', 'AML', 'KYC', 'regulatory', 'jurisdiction', 'reporting', 'sanctions', 'suspicious transaction', 'compliance report', 'AUSTRAC', 'FinCEN'."
+description: "SIINDEX PQSI Compliance — AML/KYC monitoring, transaction surveillance, jurisdiction flags, regulatory reporting, and compliance event logging for the IN$DEX Sovereign Network. Invoke when screening transactions for AML/CFT risk, generating regulatory reports, checking jurisdiction compliance, monitoring high-risk activity patterns, or logging compliance events. Triggers: 'compliance', 'AML', 'KYC', 'regulatory', 'jurisdiction', 'reporting', 'sanctions', 'suspicious transaction', 'compliance report', 'FinCEN'."
 version: "1.0.0"
 author: IN$DEX Civilisation Protocol
 license: Proprietary — IN$DEX Sovereign Network
@@ -97,7 +97,6 @@ RESOLUTION STATUS: [PENDING / IN REVIEW / RESOLVED / REPORTED]
 
 | Jurisdiction | Regulator | Key Obligation | Reporting Threshold |
 |-------------|-----------|----------------|---------------------|
-| Australia (AU) | AUSTRAC | AML/CTF Act 2006 | A$10,000 cash / A$2,000 int'l |
 | Philippines (PH) | AMLC | AMLA 2001 + amendments | PHP 500,000 (≈A$11,500) |
 | Nigeria (NG) | NFIU / CBN | MLPA 2022 | NGN 5,000,000 (≈A$5,000) |
 | USA (US) | FinCEN | BSA / Bank Secrecy Act | USD 10,000 |
@@ -202,7 +201,7 @@ Citizens retain full sovereignty over their funds. Compliance monitoring is tran
 ## Example Invocations
 
 **User:** "A citizen is trying to send A$12,000 to an external wallet but is only Tier 1"
-→ Apply Rule TM-01 + KYC Deficiency Protocol. Generate compliance event log. Draft citizen notification. Flag for AUSTRAC TTR filing.
+→ Apply Rule TM-01 + KYC Deficiency Protocol. Generate compliance event log. Draft citizen notification.
 
 **User:** "Generate a suspicious matter report for wallet activity showing 9 × A$990 transactions in 2 hours"
 → Apply Rule TM-04 structuring suspicion. Generate SMR template. Escalate to PQSI T3 threat.
