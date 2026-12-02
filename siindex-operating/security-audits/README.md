@@ -1,5 +1,7 @@
 # Security Audits
 
+**Status:** Audit date 2026-11-02. Four findings remain open as of the latest check: #2, #3, #5 and #7, as recorded in the table below (not re-verified on 2026-12-03). Finding #6 is still marked Open in the table, but vercel.json now sets a Content-Security-Policy header (it allows 'unsafe-inline'), so it is not counted here and its status needs review.
+
 ## 2026-11-02: Auth and OTP audit
 
 Audit of the magic-link and OTP flow (PKCE bypass and token-stealing paths). Findings and status as of 2026-11-02, end of day.
@@ -15,12 +17,29 @@ Audit of the magic-link and OTP flow (PKCE bypass and token-stealing paths). Fin
 | 6 | No Content-Security-Policy header | vercel.json | **Open.** Only nosniff, X-Frame-Options and Referrer-Policy are set. Turnstile needs challenges.cloudflare.com allowed when a CSP is added. |
 | 7 | Session stored in localStorage (Supabase default key sb-<project>-auth-token), readable by any XSS | all createClient pages | **Open.** persistSession is on by default. No CSP yet (item 6). |
 
+### Consent-queue cross-reference (open findings)
+
+| # | Consent-queue Decision ID |
+|---|---|
+| 2 | Awaiting consent (no entry filed) |
+| 3 | Awaiting consent (no entry filed) |
+| 5 | Awaiting consent (no entry filed) |
+| 6 | Awaiting consent (no entry filed; status review pending, see status line) |
+| 7 | Awaiting consent (no entry filed) |
+
+**Rule:** No open finding may be closed without a consent-queue entry filed before the fix runs, per the mandatory-hash rule (../SUB-AGENT-CONSENT-MODEL.md section 4, commits a668a3b and 5503cd5).
+
 ## Not checked
 
-- Supabase Auth redirect allow-list (URL Configuration).
-- Grants on get_citizen_by_phone and related RPCs.
-- create_user:false on phone OTP calls (not applied).
 - Per-number SMS limits (Supabase exposes project-wide caps only).
+
+## December pre-pilot checklist
+
+Due: before 6 December 2026.
+
+- [ ] Supabase Auth redirect allow-list (URL Configuration).
+- [ ] Grants on get_citizen_by_phone and related RPCs.
+- [ ] create_user:false on phone OTP calls (not applied).
 
 ## Related
 
