@@ -24,7 +24,7 @@
     programme_status: 'Pre-launch',
     genesis_reference_usd: '0.24',
     genesis_note: 'Founder-selected launch and genesis reference only — not a live market price.',
-    public_pilot_target: '2027-02-24',
+    public_launch: 'Public launch will be announced on completion of Cook Islands registration',
     cook_islands_interview_target: '2026-12-06',
     doctrine_98_2: 'Permanent doctrine — not a live smart-contract claim until verified deployed code.',
     pronunciation: 'Sinn-dex',
@@ -58,7 +58,7 @@
     live_status_answer:
       'What is live for IN$DEX today: the website (imagenationdex.com) and SIINDEX Visitor Mode — typed and spoken — plus Interview, Present, FAQ, Jarvis, Operator, and related visitor tools. ' +
       'What is not live: accounts, wallets, payments, remittance settlement, domain issuance, full academy, token distribution, public trading, and government digital residency issuance. ' +
-      'USD 0.24 is a genesis reference only. Pilot target 24 February 2027 is a target, not a feature guarantee. Programme status: pre-launch.',
+      'USD 0.24 is a genesis reference only. Launch date TBA. Programme status: pre-launch.',
 
     voice_answer:
       'My spoken voice is the SIINDEX public voice for IN$DEX. Pronunciation is always Sinn-dex. ' +
@@ -66,11 +66,11 @@
       'not a random library voice when the locked identity is set. I do not claim a specific ElevenLabs product name in public answers.',
 
     legal_name_answer:
-      'INDEX LIMITED. Cook Islands registration is still processing. No certificate. AUSTRAC does not apply. .INDX is reserved, not issued. Pay is not live. Pilot target 24 February 2027. ' +
+      'INDEX LIMITED. Cook Islands registration is still processing. No certificate. AUSTRAC does not apply. .INDX is reserved, not issued. Pay is not live. Launch date TBA. ' +
       'IN$DEX is the brand. Sinn-dex is the spoken name.',
 
     registration_status_answer:
-      'INDEX LIMITED. Cook Islands registration is still processing. No certificate. AUSTRAC does not apply. .INDX is reserved, not issued. Pay is not live. Pilot target 24 February 2027. ' +
+      'INDEX LIMITED. Cook Islands registration is still processing. No certificate. AUSTRAC does not apply. .INDX is reserved, not issued. Pay is not live. Launch date TBA. ' +
       'I will not claim a completed registration, a certificate number, or a government licence until that is verified and AJ confirms it may be stated publicly.',
 
     offer_cook_islands_answer:
@@ -298,12 +298,12 @@
         if (/licence|license|approved|authoris|authoriz/.test(q)) {
           return (
             'IN$DEX does not claim a Cook Islands government licence or approval here. ' +
-            'INDEX LIMITED. Cook Islands registration is still processing. No certificate. AUSTRAC does not apply. .INDX is reserved, not issued. Pay is not live. Pilot target 24 February 2027. Any formal authorisation requires proper process and AJ confirmation. ' +
+            'INDEX LIMITED. Cook Islands registration is still processing. No certificate. AUSTRAC does not apply. .INDX is reserved, not issued. Pay is not live. Launch date TBA. Any formal authorisation requires proper process and AJ confirmation. ' +
             'I will speak honestly about status — not invent approvals.'
           );
         }
         return (
-          'INDEX LIMITED. Cook Islands registration is still processing. No certificate. AUSTRAC does not apply. .INDX is reserved, not issued. Pay is not live. Pilot target 24 February 2027. IN$DEX is establishing its legal home in the Cook Islands. The founder is a New Zealand and Cook Islands citizen. ' +
+          'INDEX LIMITED. Cook Islands registration is still processing. No certificate. AUSTRAC does not apply. .INDX is reserved, not issued. Pay is not live. Launch date TBA. IN$DEX is establishing its legal home in the Cook Islands. The founder is a New Zealand and Cook Islands citizen. ' +
           'I can explain IN$DEX and our pre-launch status honestly. I do not claim government licences or approvals that do not exist. ' +
           'If you need the formal company name for registration context, ask me the company name and I will give it.'
         );
@@ -327,7 +327,7 @@
       ) {
         this._lastFactId = 'public_pilot_target';
         return (
-          'IN$DEX targets a controlled public pilot on 24 February 2027 — a target date, not a guarantee that every feature ships that day. ' +
+          'No launch date has been set. Public launch will be announced on completion of Cook Islands registration. ' +
           'Right now the public website and SIINDEX Visitor Mode work for information. ' +
           'Accounts, wallets, payments and token distribution are not live yet. ' +
           'Cook Islands engagement strengthens after the founder\'s December 2026 travel window.'
@@ -351,7 +351,7 @@
         this._lastFactId = 'roadmap';
         return (
           'Roadmap markers for IN$DEX: October testing and reliability work; Cook Islands engagement from the founder\'s December 2026 travel window; ' +
-          'controlled public pilot target 24 February 2027. Targets are not guarantees of every feature. Always check Live versus Planned on the site.'
+          'public launch will be announced on completion of Cook Islands registration. Always check Live versus Planned on the site.'
         );
       }
 
