@@ -44,7 +44,7 @@ The order's wording contained claims the repo does not support. The application 
 - Live: the website and information-only tools above.
 - Not live: accounts, wallets, payments, Pay, remittance, token distribution, public trading, domain issuance.
 - Pilot: controlled public pilot targeted for 24 February 2027. A target, not a guarantee.
-- AUSTRAC does not apply. No government licence or approval is claimed.
+- No government licence or approval is claimed.
 
 **Contact:** Arthur John Henry · imagenationdex.com
 

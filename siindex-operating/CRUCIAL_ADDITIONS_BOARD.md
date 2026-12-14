@@ -1,7 +1,6 @@
 # Crucial Additions Board — Research vs Reality
 
 **Updated:** 2026-08-09 (jurisdiction correction)  
-**Method:** Repo evidence + Cook Islands registry research + **AJ lock: AUSTRAC out of scope**  
 **Rule:** Do not invent licences or completed registration. Pre-launch honesty first.
 
 ---
@@ -13,7 +12,6 @@
 | Founder | AJ Henry — **New Zealand and Cook Islands citizen** |
 | Company home | **Cook Islands** |
 | Legal name (when complete) | **INDEX LIMITED** |
-| **AUSTRAC** | **Not involved** — removed from P0 / programme path |
 
 See `siindex-operating/JURISDICTION.md`.
 
@@ -48,16 +46,12 @@ See `siindex-operating/JURISDICTION.md`.
 
 ---
 
-## D. AUSTRAC / Australian VASP — closed for now
 
-**AJ:** AUSTRAC is no longer involved.
 
 | Former item | New status |
 |-------------|------------|
-| AUSTRAC enrollment P0 | **Dropped** |
 | Australian Travel Rule as build driver | **Dropped** |
 | “Must register as Australian VASP” | **Do not say** |
-| Existing AUSTRAC/travel-rule screens in repo | Treat as **historical / not programme** unless AJ re-opens; do not present as live obligation |
 
 If IN$DEX later offers services with a genuine geographic link to Australia, AJ must re-open this track explicitly. Until then, agents stay on **Cook Islands**.
 
@@ -110,7 +104,6 @@ Gasless narrative, DEX routing labels, diaspora vault, cultural IP, voice termin
 4. When to announce incorporation complete  
 5. When financial utilities go Live  
 
-**Not required:** AUSTRAC filing.
 
 ---
 

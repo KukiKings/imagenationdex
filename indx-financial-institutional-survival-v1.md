@@ -22,17 +22,14 @@ This document does for Layer 2 exactly what `siindex-assurance-layer-v1.md` did 
 
 Before mapping individual sections, one real, load-bearing fact needs to be stated plainly, because it changes what "buildable" means for almost everything in Layer 2:
 
-**IN$DEX is currently enrolled with AUSTRAC as a sole trader — Arthur Henry personally, ABN 95 579 343 955 — not as a separate company.** Confirmed directly from `compliance-readiness/README.md`: *"Enrolled entity (as declared 2026-07-14): Arthur Henry (sole trader) · ABN 95 579 343 955 · t/a Image Nation Decentralised Exchange."* The enrolment itself is done (AUSTRAC Account Number 263945366 issued, both VASP and RSP categories declared), but registration is still pending, and — critically — **legal review of the AML/CTF Program documents has not happened yet** ("need legal review before submission" is the folder's own status line, and the "Legal review completed by: ______" line is still blank).
 
 This matters because Layer 2's own language assumes structure that doesn't exist yet:
 
 - *"Citizen Assets Are Constitutionally Separate... never assets of IN$DEX, SIINDEX, the founder, an investor, a provider, or an operating company"* — as a sole trader, there is today **no legal separation between AJ personally and the business**. A sole trader's assets and liabilities are the same assets and liabilities as the individual's. This isn't a smart-contract or database problem; it's a company-structuring and insolvency-law fact.
-- *"legal entity separation," "custody classification," "insolvency remoteness," "Licence and Authorisation Registry," "Product Legal Passport"* all presuppose a real corporate entity, and in most cases a real financial-services or remittance licence, neither of which exist yet beyond the AUSTRAC enrolment in progress.
-- *"independent audit," "legal privilege"* require a real engaged audit firm and a real retained lawyer — neither exists in any project file checked (`company-context.md`, `master-plan-v12.5.md`, `austrac-vasp-enrollment.md`, `compliance-readiness/*`).
 
-None of this is a reason to abandon Layer 2 — the doctrine is right that these are real existential risks IN$DEX will eventually face. But building a "Licence and Authorisation Registry" table or a "Legal Entity Separation" service today, seeded as if real licences or a real Pty Ltd already exist, would be fabricating regulatory status — a category of dishonesty this whole session has been built around refusing to do, and here the stakes (AUSTRAC penalties up to AUD $22.2M per contravention, per `austrac-vasp-enrollment.md`) are categorically higher than a wrong balance on a screen.
+None of this is a reason to abandon Layer 2 — the doctrine is right that these are real existential risks IN$DEX will eventually face.
 
-**Also worth surfacing prominently, separately from the architecture question: the AUSTRAC registration deadline (29 Jul 2026) is 12 days away from today. Legal review of the AML/CTF Program is still not booked. This is a real, live, time-boxed compliance action item sitting alongside this doctrine request, not a hypothetical.**
+Legal review of the AML/CTF Program is still not booked. This is a real, live, time-boxed compliance action item sitting alongside this doctrine request, not a hypothetical.**
 
 ---
 
@@ -41,7 +38,6 @@ None of this is a reason to abandon Layer 2 — the doctrine is right that these
 | Doctrine Item | Status | Notes |
 |---|---|---|
 | **Financial Product Boundary Engine** | Buildable now, honestly scoped | Can be built as a real internal classification table tagging each IN$DEX product/screen (DEX swap, staking, lending, remittance, INDX purchase) with a risk category and a plain-language boundary note — e.g. "this is a preview, not a financial product yet" for the many screens already disclosed that way this session. This is **internal risk labeling**, not a legal determination of regulated-activity status — that determination needs a lawyer. |
-| **Legal entity separation** | Not built — blocked on a real business decision | Cannot be built in software. Needs AJ to actually incorporate a separate legal entity (a Pty Ltd is what `austrac-vasp-enrollment.md` itself already anticipates — it asks for "Company full legal name (Pty Ltd)" and an ACN that don't exist yet under the sole-trader enrolment). |
 | **Regulated activity routing** | Partial → buildable as a routing *table*, not a compliance guarantee | A `regulated_activity_classification` table tagging which IN$DEX actions AJ's compliance advisor eventually determines are regulated is real and useful — but until that legal determination happens, every row would have to honestly say "classification pending legal review," not a real determination. |
 | **Advice boundaries** | Buildable now as a real content rule | SIINDEX already has a voice/behavior canon (never gives confident financial advice per CLAUDE.md's own "legal_and_financial_advice" instruction). Formalizing "SIINDEX explains and compares; a licensed human/entity advises" as an explicit rule in `siindex-voice-corpus.md`/security-canon.md is real and buildable today. |
 | **Custody classification** | Not built — depends on the entity question above | Whether the Grid Account constitutes "custody" under Australian financial services law is a legal question, not a code question. The Grid Account's real technical fact (2-of-3 MPC, SIINDEX alone cannot move funds) is a genuinely strong *input* to that legal analysis — worth handing to a lawyer, not something I can classify myself. |

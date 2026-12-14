@@ -99,7 +99,7 @@ The three canon files do not define a machine-to-machine heartbeat, board loggin
 - **C2 Law and pillar counts.** The canon files disagree with each other and with `about.html`. Ignored here per the order.
 - **C3 Token status.** The canon records a mainnet mint with authorities revoked, and the on-chain read today agrees (S32). But DEPLOYMENT.md section 5 says no mint exists, `js/indx-wallet.js` line 28 still holds the placeholder `INDXmintAddressPlaceholderReplaceAtTGE`, `about.html` says not deployed, and the persona treats it as not deployed. The public wording is AJ's decision.
 - **C4 98/2.** Canon calls it untouchable with an automatic T4 block. No code enforces it. It must not be described as immutable or on-chain.
-- **C5 Company and regulator.** Law 8's caveat describes a sole-trader AUSTRAC enrolment and a plan to withdraw it after Cook Islands registration. Locked facts now say AUSTRAC does not apply and the company is INDEX LIMITED (no certificate). The caveat is out of date.
+- The caveat is out of date.
 - **C6 Stale caveats.** Canon says `auth.users` has zero rows (now 5), that the command centre has no authentication gate, and that no session was ever bound. None was re-verified here beyond the row count.
 - **C7 Authority of canon.** Section I says canon wins over in-context reasoning. The canon was deleted from main as unreconciled; the working authority is AJ's chat instruction. Do not cite this rule as enforced.
 - **C8 PIN lockout.** Canon contradicts itself (see S19).

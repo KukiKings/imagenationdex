@@ -1,6 +1,6 @@
 # Companies
 
-> **[SUPERSEDED — see 2026-07-29 section at foot of file]** Entries below dated before 2026-07-15 reflect what was true at the time. Three canonical facts have since moved: the launch date (24 Feb 2027 → **24 Feb 2027**, AJ 2026-07-19), the public price target (**$2.50 removed entirely** from all citizen-facing copy — internal conditional target only), and the entity path (**Cook Islands only**; AUSTRAC no longer treated as a gating constraint, AJ 2026-07-29). Historical lines are retained unaltered per standing convention.
+> **[SUPERSEDED — see 2026-07-29 section at foot of file]** Entries below dated before 2026-07-15 reflect what was true at the time. Three canonical facts have since moved: the launch date (24 Feb 2027 → **24 Feb 2027**, AJ 2026-07-19), the public price target (**$2.50 removed entirely** from all citizen-facing copy — internal conditional target only), and the entity path (**Cook Islands only**; Historical lines are retained unaltered per standing convention.
 
 ## SIINDEX / IN$DEX (ImageNation Decentralised Exchange)
 
@@ -37,7 +37,7 @@
 
 ## Regulatory / Compliance (Session 119, 10 Jul 2026)
 
-- **[[austrac]]** — Australian VASP/AML regulator; Travel Rule mandatory 31 Mar 2026. ✅ **ENROLMENT SUBMITTED 14 Jul 2026** (15 days early) — AAN 263945366, enrolled as VASP (all 5 services) + RSP (independent remittance dealer), entity: Arthur Henry sole trader ABN 95 579 343 955 t/a Image Nation Decentralised Exchange, commencement declared 24 Feb 2027. Next: registration form (watch imagenationdex@gmail.com), legal review of compliance-readiness/ drafts, then registration. Corridor page steppers still `current` — can flip to `done` for the enrolment step.
+- Travel Rule mandatory 31 Mar 2026. ✅ **ENROLMENT SUBMITTED 14 Jul 2026** (15 days early) — AAN 263945366, enrolled as VASP (all 5 services) + RSP (independent remittance dealer), entity: Arthur Henry sole trader ABN 95 579 343 955 t/a Image Nation Decentralised Exchange, commencement declared 24 Feb 2027. Next: registration form (watch imagenationdex@gmail.com), legal review of compliance-readiness/ drafts, then registration. Corridor page steppers still `current` — can flip to `done` for the enrolment step.
 
 ## Incorporation / Jurisdiction (Session 119 x33, 12 Jul 2026)
 
@@ -49,7 +49,7 @@
 
 ## Custody Infrastructure (compliance-readiness drafts, 14 Jul 2026)
 
-- **[[squads]]** — Squads Protocol v4 multisig declared as Grid Account custody model (2-of-3 MPC keys: device/cloud/recovery; no seed phrases, no unilateral platform control); cited in AUSTRAC AML/CTF Program Part A + business description; implementation status unconfirmed
+- **[[squads]]** — Squads Protocol v4 multisig declared as Grid Account custody model (2-of-3 MPC keys: device/cloud/recovery; no seed phrases, no unilateral platform control); implementation status unconfirmed
 
 ## Onchain Infrastructure — Planning (Session 119, 10 Jul 2026)
 
@@ -97,7 +97,7 @@
 ### Status corrections to entries above
 
 - **[[meteora]]** — the "conflicts with Session 63's Raydium CPMM decision, needs reconciliation" note on line 25 is now **RESOLVED**: Raydium CPMM, per the launchpad architecture finding above. The Two-Phase Meteora Alpha Vault → LaunchLab plan (Session 114) is superseded; the Alpha Vault UI card was reframed as "TGE Launch Mechanism — Under Review" (Session 121 x96).
-- **[[austrac]]** — AAN 263945366 enrolment remains submitted; REG-22048 IND Remitter registration and UER-162931 enrolment-detail update both **SUBMITTED 17 Jul 2026** (Session 121 x49–x50). Registration now sits **under assessment**. Note the recorded commencement date (24 Feb 2027) predates the launch move to 24 Feb 2027 and may need updating with the regulator. As of 2026-07-29 AUSTRAC is no longer treated as the gating constraint on structure — Cook Islands only.
+- REG-22048 IND Remitter registration and UER-162931 enrolment-detail update both **SUBMITTED 17 Jul 2026** (Session 121 x49–x50). Registration now sits **under assessment**. Note the recorded commencement date (24 Feb 2027) predates the launch move to 24 Feb 2027 and may need updating with the regulator.
 - **[[cook-islands]]** — registry account submitted and company name decided (2026-07-29, commit c50f2b9). Constraint of record: Parliament is dissolved, caretaker government, **election 12 Aug 2026** — this undercuts any "engage CAWG now" urgency framing. FSC review expected December.
 
 ### Fabricated entities — withdrawn, do not re-file

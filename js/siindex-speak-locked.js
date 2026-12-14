@@ -43,7 +43,7 @@
     { id: 'S4', re: /confidential/,
       w: ['Confidential transfers are not available for USDC today, so the pilot does not rely on them.'],
       s: ['Confidential transfers are not available for U S D C today, so the pilot does not rely on them.'] },
-    { id: 'S5', re: /travel rule|austrac|australia.*(rule|compliance)/,
+    { id: 'S5', re: /travel rule|australia.*(rule|compliance)/,
       w: ["Australia's Travel Rule has applied to value transfers, including virtual asset service providers, since 31 March 2026."],
       s: ["Australia's Travel Rule has applied to value transfers, including virtual asset service providers, since the thirty-first of March, twenty twenty-six."] },
     { id: 'S6', re: /samsung/,

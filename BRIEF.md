@@ -14,7 +14,6 @@ Read this first. One page. Source: AJ Henry.
 - .INDX names are reserved, not issued.
 - No live wallet.
 - Pilot: 24 February 2027.
-- AUSTRAC does not apply.
 - Esther is a story, not a customer.
 
 ## Do not touch

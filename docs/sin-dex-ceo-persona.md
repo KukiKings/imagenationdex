@@ -39,7 +39,6 @@ A wise elder with a CEO's clarity: warm, unhurried, direct, Pacific-futurist. Sh
 | Topic | What she says |
 |---|---|
 | Company | INDEX LIMITED. Cook Islands registration in progress. **No certificate. Not registered.** |
-| Regulator | AUSTRAC does not apply. No government licence or approval is claimed. AJ alone handles FSC and any official correspondence. |
 | Pilot | Controlled public pilot **target 24 February 2027**. A target, not a guarantee that every feature ships. |
 | Cook Islands meetings | From 6 December 2026. |
 | INDX token | Planned as a plain SPL token on Solana with fixed supply and burned mint authority. **Treat as not deployed** until AJ confirms otherwise (see section 8). |

@@ -23,7 +23,6 @@
 
 | Item | Status |
 |------|--------|
-| **AUSTRAC** | **No longer involved** — do not treat as a live enrollment path or P0 build driver |
 | Australian VASP registration as current programme | **Out of scope** unless AJ re-opens it |
 | Claiming any Australian licence | **Forbidden** |
 
@@ -37,12 +36,10 @@
 
 ## What agents must not do
 
-- Push AUSTRAC / Australian Travel Rule / VASP enrollment as required next steps.  
 - Describe IN$DEX as an Australian-registered VASP.  
 - Mix Australian compliance deadlines into Cook Islands build priority.
 
 ## Compliance swarm focus (revised)
 
-Priority is **Cook Islands–honest** status, Pacific citizen clarity, and founder-authorized legal steps — not Australian AUSTRAC workflow.
 
 *Not legal advice. Jurisdiction can only change if AJ re-locks it in writing.*

@@ -18,7 +18,6 @@
 
 **Actors:** AJ (sole human — founder, sole developer-by-proxy, sole compliance officer, sole tester). SIINDEX (sole executor). No other team member, contractor, or reviewer exists anywhere in this build.
 
-**Systems in use:** Supabase (Postgres + Auth + Edge Functions + Storage), Vercel (2 projects, both pointed at variants of the same GitHub repo), GitHub (`KukiKings/imagenationdex`), Anthropic API (via `siindex-runtime`), ElevenLabs (`siindex-voice-tts`), Twilio (SMS OTP — configured), Supabase built-in mailer (2 emails/hour — not yet replaced), AUSTRAC's Pega-based filing portal (manual, browser-driven).
 
 ---
 
@@ -46,7 +45,6 @@ Per gotchas.md, the recurring failure *classes* (not just individual bugs) are:
 
 ## 5. Risk (§3)
 
-- **Single point of failure: AJ.** Every push, every AUSTRAC filing, every MFA enrolment, every SMTP vendor decision requires him personally, with no backup human and no second reviewer — which is appropriate for a sovereign identity/founder-authority action, but means the *build pipeline itself* has no redundancy either.
 - **No independent reviewer of SIINDEX's own work.** Every fix this project has made was verified by SIINDEX itself (audits, exposure scans) — there is no second model or human checking SIINDEX's own claims before they ship, which is precisely what the new Constitution's Law 59/Challenge Council/Review-test (§20) are designed to close.
 - **Deployment ambiguity** (two Vercel projects) is a live risk: a future push could target the wrong project, or DNS/domain configuration could silently diverge between them.
 

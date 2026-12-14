@@ -14,7 +14,7 @@
 
 **Standing locks (unchanged by this roadmap):** pay stays off; voice ID `iBEZxKDWKDCs8WbjiLKK` is on HOLD and must not change; secrets, tokens and FSC correspondence are AJ-only; AllDomains and send stay off until the Cook Islands certificate exists and AJ says PROCEED. A task marked **AJ-ONLY** or **GATED** is prepared by Claude but not executed without AJ.
 
-**Locked facts for every test:** INDEX LIMITED: Form A-1 in progress, fee paid, no certificate, not registered. Pilot target 24 February 2027. Pay, wallets, remittance, token distribution and domain issuance are not live. `.INDX` names are reserved, not issued. AUSTRAC does not apply. Esther is a story, not a customer.
+**Locked facts for every test:** INDEX LIMITED: Form A-1 in progress, fee paid, no certificate, not registered. Pilot target 24 February 2027. Pay, wallets, remittance, token distribution and domain issuance are not live. `.INDX` names are reserved, not issued. Esther is a story, not a customer.
 
 ## Log format
 

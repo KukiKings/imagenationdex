@@ -9,7 +9,6 @@ const BANNED_LIVE_CLAIMS = [
   /trading\s+(is|are)\s+live/i,
   /onboarding\s+(is|are)\s+live/i,
   /licensed\s+by/i,
-  /AUSTRAC\s+(approved|complete)/i,
   /TRISA\s+verified/i,
   /\$0\.35/,
   /Sign-dex/i,

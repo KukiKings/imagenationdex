@@ -22,7 +22,6 @@ knowledge → policy_gate → evidence → fact_verifier → verify
 | `askers` | `government` · `citizen` · `family` · `unbanked` · `aj` · `other` |
 | `jurisdiction_focus` | e.g. Cook Islands, Pacific, general |
 | `must_check` | living knowledge, white paper, second brain, current policy year |
-| `forbidden` | invent licences, live prices, live wallets/payments, AUSTRAC path |
 | `output` | `answer_draft` · `brief` · `video_package` · `all` |
 
 ## Answer quality bar

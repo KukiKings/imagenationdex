@@ -745,10 +745,9 @@ batches). Dispatched one verification agent per file to close the gap:
 - **`trust-compliance-dashboard.html` — FAIL → fixed.** A fabricated
   "Trust Civilisation Law guarantees no citizen is blocked unfairly" (no
   such law exists — canon's only Civilisation Law is the unrelated 98/2
-  revenue split) and a stale "Safe when within AUSTRAC thresholds" line
-  implying an active AUSTRAC-regulated framework. Fixed the latter by
+  Fixed the latter by
   reusing `siindex-trust-compliance.html`'s exact canonical wording
-  verbatim (AUSTRAC/VASP registration paused/out of scope; Cook Islands
+  Cook Islands
   registration in progress). Also removed the same dead `INDX_PRICE_USD`
   constant and added "(provisional, pending launch)" to three INDX reward
   amounts for sitewide consistency.

@@ -22,7 +22,6 @@
 3. **Cross-border remittance compliance** — IN$DEX today is a database-ledger remittance platform (no live blockchain settlement, no live fiat on/off-ramp). Counsel input is needed on whether and when the Money Changing & Remittance Businesses Act 2009 (administered by the Cook Islands Financial Supervisory Commission, FSC) applies to a platform at this stage of development, and what would trigger a licensing requirement.
 4. **AML/CTF program review** — before any token or fiat on/off-ramp goes live, counsel should review what AML/CTF program is legally required under Cook Islands law.
 
-**Explicitly out of scope for now:** Australian AUSTRAC registration/compliance. Per the founder's own written jurisdiction lock (`siindex-operating/JURISDICTION.md`, locked 2026-08-09): "AUSTRAC — No longer involved — do not treat as a live enrollment path or P0 build driver," and "Australian VASP registration as current programme — Out of scope unless AJ re-opens it." Do not ask counsel to work on AUSTRAC matters unless AJ has explicitly reopened that track since 2026-08-09.
 
 ---
 

@@ -66,11 +66,11 @@
       'not a random library voice when the locked identity is set. I do not claim a specific ElevenLabs product name in public answers.',
 
     legal_name_answer:
-      'INDEX LIMITED. Cook Islands registration is still processing. No certificate. AUSTRAC does not apply. .INDX is reserved, not issued. Pay is not live. Launch date TBA. ' +
+      'INDEX LIMITED. Cook Islands registration is still processing. No certificate. .INDX is reserved, not issued. Pay is not live. Launch date TBA. ' +
       'IN$DEX is the brand. Sinn-dex is the spoken name.',
 
     registration_status_answer:
-      'INDEX LIMITED. Cook Islands registration is still processing. No certificate. AUSTRAC does not apply. .INDX is reserved, not issued. Pay is not live. Launch date TBA. ' +
+      'INDEX LIMITED. Cook Islands registration is still processing. No certificate. .INDX is reserved, not issued. Pay is not live. Launch date TBA. ' +
       'I will not claim a completed registration, a certificate number, or a government licence until that is verified and AJ confirms it may be stated publicly.',
 
     offer_cook_islands_answer:
@@ -298,12 +298,12 @@
         if (/licence|license|approved|authoris|authoriz/.test(q)) {
           return (
             'IN$DEX does not claim a Cook Islands government licence or approval here. ' +
-            'INDEX LIMITED. Cook Islands registration is still processing. No certificate. AUSTRAC does not apply. .INDX is reserved, not issued. Pay is not live. Launch date TBA. Any formal authorisation requires proper process and AJ confirmation. ' +
+            'INDEX LIMITED. Cook Islands registration is still processing. No certificate. .INDX is reserved, not issued. Pay is not live. Launch date TBA. Any formal authorisation requires proper process and AJ confirmation. ' +
             'I will speak honestly about status — not invent approvals.'
           );
         }
         return (
-          'INDEX LIMITED. Cook Islands registration is still processing. No certificate. AUSTRAC does not apply. .INDX is reserved, not issued. Pay is not live. Launch date TBA. IN$DEX is establishing its legal home in the Cook Islands. The founder is a New Zealand and Cook Islands citizen. ' +
+          'INDEX LIMITED. Cook Islands registration is still processing. No certificate. .INDX is reserved, not issued. Pay is not live. Launch date TBA. IN$DEX is establishing its legal home in the Cook Islands. The founder is a New Zealand and Cook Islands citizen. ' +
           'I can explain IN$DEX and our pre-launch status honestly. I do not claim government licences or approvals that do not exist. ' +
           'If you need the formal company name for registration context, ask me the company name and I will give it.'
         );

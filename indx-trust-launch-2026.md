@@ -10,8 +10,7 @@
 ## Research Validation (2026)
 
 **Regulatory confirmation:**
-- AUSTRAC VASP obligations active from 1 July 2026. Compliance Officer deadline: 29 July 2026 (new VASPs). 3-year CDD transition: Mar 2026 → Mar 2029.
-- AUSTRAC: VASPs exempt from initial CDD for <AUD 1,000 withdrawals to self-hosted wallets where the person is not otherwise the VASP's customer — confirms tiered/progressive KYC is lawful.
+- Compliance Officer deadline: 29 July 2026 (new VASPs). 3-year CDD transition: Mar 2026 → Mar 2029.
 - EU Data Act (Sep 2025): eliminates switching fees, mandates machine-readable portability, requires seamless provider transitions by Sep 2027.
 - Australia CDR (Consumer Data Right): reset with portability as key component, extended to non-bank lenders March 2025.
 - ISO/IEC TS 27560: defines consent receipts as authoritative documents serving as 'authoritative copy' of consent records. Standard exists — IN$DEX implements it.
@@ -74,7 +73,6 @@ Every sensitive action creates a consent receipt. Receipt contains:
 
 Format: machine-readable (JSON) + human-readable (plain language card).
 
-Retention: 7 years minimum (AUSTRAC AML/CTF requirement).
 
 **Doctrine:** Consent should leave proof.
 
@@ -111,7 +109,6 @@ Homepage line: "SIINDEX will tell you when it is safe to continue."
 
 Sections:
 1. Progressive Verification — tiers, what each tier permits, how to progress
-2. AML/CTF Posture — AUSTRAC obligations, risk-based CDD, Travel Rule
 3. Privacy Controls — data collection, purpose limitation, CDR alignment
 4. Child Safety — no child data, guardian controls, age verification approach
 5. Cultural Rights Protection — prior consent, communal covenant, FPIC
@@ -289,7 +286,6 @@ Every blocked, paused, disputed, or high-impact action must have:
 - Human/steward/council route (who reviews)
 - Expected timeframe (standard: 24h, complex: 5 business days)
 - Evidence required (what to provide)
-- External escalation (AUSTRAC, OAIC, consumer tribunal where applicable)
 
 **Doctrine:** A citizen must be able to challenge the system.
 

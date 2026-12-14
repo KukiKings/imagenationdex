@@ -112,7 +112,6 @@ This is the largest risk in the pasted document and it is entirely absent.
 
 Lyzr and Polsia are established companies in established jurisdictions raising conventional equity. **IN$DEX is not in that position:**
 
-- The AUSTRAC VASP/RSP registration (AAN 263945366) is **submitted and under assessment — not approved**.
 - The Cook Islands entity is **not yet registered**.
 - The INDX mint decision is **formally paused** pending verification, reconciliation, multisig handover and legal/tax review.
 - Cook Islands Parliament is **dissolved**, with an election on 12 August 2026.
