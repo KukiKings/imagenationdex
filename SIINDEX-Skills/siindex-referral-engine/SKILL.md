@@ -239,8 +239,8 @@ When AJ asks "what should we do to grow referrals?", choose from these campaigns
 
 ---
 
-### Campaign C — Launch Countdown Referral Push
-**When to use:** 30–60 days before L99 (24 February 2027).
+### Campaign C — Launch Referral Push
+**When to use:** once a public launch has been announced.
 
 **What to do:**
 1. Email / SMS all citizens with their referral code

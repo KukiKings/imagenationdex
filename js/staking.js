@@ -660,35 +660,6 @@
      GOD MODE ROUND 2 JS — staking.html
   ═══════════════════════════════════════════════════════ */
 
-  // Feature 1: Grand Sync countdown (TGE Feb 24 2026 AEST)
-  (function initGrandSyncCountdown() {
-    const TARGET = new Date('2027-02-24T00:00:00+11:00');
-    const gsD = document.getElementById('gsD');
-    const gsH = document.getElementById('gsH');
-    const gsM = document.getElementById('gsM');
-    const gsS = document.getElementById('gsS');
-    function tick() {
-      const ms = TARGET - Date.now();
-      if (ms <= 0) {
-        if (gsD) gsD.textContent = '0';
-        if (gsH) gsH.textContent = '00';
-        if (gsM) gsM.textContent = '00';
-        if (gsS) gsS.textContent = '00';
-        return;
-      }
-      const d = Math.floor(ms / 86400000);
-      const h = Math.floor((ms % 86400000) / 3600000);
-      const m = Math.floor((ms % 3600000) / 60000);
-      const s = Math.floor((ms % 60000) / 1000);
-      if (gsD) gsD.textContent = d;
-      if (gsH) gsH.textContent = String(h).padStart(2, '0');
-      if (gsM) gsM.textContent = String(m).padStart(2, '0');
-      if (gsS) gsS.textContent = String(s).padStart(2, '0');
-    }
-    tick();
-    setInterval(tick, 1000);
-  })();
-
   // Feature 2: Rewards cumulative sparkline — built from real transaction history
   function drawRewardsSparkline() {
     const canvas = document.getElementById('rewardsSparkline');

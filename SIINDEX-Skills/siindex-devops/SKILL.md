@@ -171,12 +171,12 @@ Verify that HTTP responses from imagenationdex.com include the required security
 
 ## L99 Launch Countdown
 
-**L99 Launch target: 24 February 2027**
+**L99 launch date: none set — launch date TBA.** Public launch will be announced on completion of Cook Islands registration.
 
-Always calculate and include days remaining in the full brief.
+Do not calculate or report a countdown or days remaining.
 
 ```
-L99 COUNTDOWN: [N] days remaining (24 Feb 2027)
+LAUNCH: date TBA (no launch date set)
 ```
 
 **Urgency flags:**
@@ -195,7 +195,7 @@ SIINDEX DEVOPS BRIEF
 ━━━━━━━━━━━━━━━━━━━━━━
 Status: [🟢 ALL SYSTEMS / 🟡 DEGRADED / 🔴 INCIDENT]
 Timestamp: [ISO 8601]
-L99 COUNTDOWN: [N] days remaining (24 Feb 2027)
+LAUNCH: date TBA
 
 SITE: imagenationdex.com
   HTTP: [200 OK / error code] | Response: [Xms] | SSL: [valid / expired]
@@ -317,7 +317,7 @@ T3+ alerts must be surfaced to AJ immediately, not buried in the brief. Lead wit
 4. **Scheduled task "last run" timing** — tasks may show a stale last-run time if Claude was restarted between sessions. Do not assume a task failed just because the last-run time is old — check enabled status first.
 5. **Security headers after vercel.json edit** — headers only update after a successful redeployment. If headers were recently fixed in `vercel.json` but the deployment is still building, report headers as "PENDING DEPLOYMENT" not failed.
 6. **`imagenationdex.com` vs `www.imagenationdex.com`** — check the apex domain. The www variant may redirect to apex or may not be configured. Report both if they behave differently.
-7. **L99 countdown timezone** — always calculate from `2027-02-24T10:00:00+10:00` (AEST). Do not use UTC or local server time.
+7. **No launch countdown** — no launch date has been set. Never compute or report days remaining.
 8. **Hostinger nameservers** — Task #33 (Fix Hostinger nameservers → site goes live) is pending. Until nameservers are pointed to Vercel, imagenationdex.com may resolve to Hostinger, not the Vercel deployment. If the site shows a Hostinger page, flag this as the cause.
 
 ---
@@ -343,7 +343,7 @@ T3+ alerts must be surfaced to AJ immediately, not buried in the brief. Lead wit
 → Fetch latest deployment for imagenationdex / KukiKings. Report status, build time, last commit.
 
 **"L99 readiness check"**
-→ Run full brief. Add L99 section with days remaining and flag any blockers against launch readiness (pending tasks #33 Hostinger, #36 Supabase auth, #53 agent swarm).
+→ Run full brief. Add L99 section with launch status and flag any blockers against launch readiness (pending tasks #33 Hostinger, #36 Supabase auth, #53 agent swarm).
 
 **"Any uncommitted changes?"**
 → Check git state. Report branch, last commit, uncommitted file count.

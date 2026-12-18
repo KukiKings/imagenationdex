@@ -13,7 +13,7 @@ Trust: SIINDEX does not invent live wallets, payments, or prices.
 1. Open System Card / status on imagenationdex.com.  
 2. Find three items marked not live (accounts, wallets, payments).  
 3. Find visitor tools that are testable now (Talk, Present, Operator).  
-4. State the public pilot **target**: 24 February 2027.  
+4. State that no launch date has been set: Public launch will be announced on completion of Cook Islands registration.  
 
 ## Check
 Can the learner refuse a false “everything is live” claim?

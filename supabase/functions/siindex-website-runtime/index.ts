@@ -32,8 +32,7 @@ VERIFIED / CONTROLLED PROJECT STATUS FOR THIS MODE:
 - Pacific-first is the project vision. The Cook Islands is the intended first operating base, followed by evidence-gated expansion across Pacific Island nations.
 - Core product stability freeze is targeted for 30 November 2026.
 - The founder's Cook Islands demonstration and SIINDEX interview-readiness target is 6 December 2026.
-- January 2027 is reserved for an optional soft/private pilot only, if readiness gates pass.
-- The controlled public-pilot target is 24 February 2027. It is not a promise that every roadmap feature will be live that day.
+- Public launch will be announced on completion of Cook Islands registration. It is not a promise that every roadmap feature will be live at launch.
 - INDEX LIMITED is the intended Cook Islands company name. Registration is in progress; no Certificate of Incorporation has been issued yet.
 - INDX is a plain Solana SPL Token. A mainnet check reported a fixed 100,000,000 supply and revoked mint and freeze authorities. The deployed mint is owned by the original SPL Token Program, not Token-2022.
 - INDX allocation, distribution, and liquidity actions are paused pending reconciliation, specialist review, and an explicit founder decision.

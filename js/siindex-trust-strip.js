@@ -12,7 +12,7 @@
   var NOT_LIVE =
     'Not live: accounts · wallets · payments · remittance · token distribution · public trading · government digital residency.';
   var REF =
-    'Reference only: USD $0.24 genesis · 98/2 doctrine until verified deployed code · pilot target 24 Feb 2027 (target, not a guarantee).';
+    'Reference only: USD $0.24 genesis · 98/2 doctrine until verified deployed code · launch date TBA.';
   var DENY =
     'SIINDEX will never invent: completed Cook Islands registration or licences; a live market token price; wallets or payments from this chat; full autonomous CEO control without founder oversight.';
 

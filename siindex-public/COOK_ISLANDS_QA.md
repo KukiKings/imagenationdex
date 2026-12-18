@@ -40,7 +40,7 @@ No claim of licence or government approval is made here. **IN$DEX** is preparing
 
 ## Q: When is the public pilot?
 
-**IN$DEX** targets a controlled public pilot on 24 February 2027. That is a target, not a guarantee that every feature launches that day.
+**IN$DEX** plans a controlled public pilot. No launch date has been set. Public launch will be announced on completion of Cook Islands registration. That is not a guarantee that every feature launches on the same day.
 
 ## Q: What about the token price $0.24?
 

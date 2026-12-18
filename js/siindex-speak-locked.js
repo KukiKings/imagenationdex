@@ -57,7 +57,7 @@
       w: ['Cook Islands registration is in progress; no Certificate of Incorporation exists yet.'],
       s: ['Cook Islands registration is in progress; no Certificate of Incorporation exists yet.'] },
     { id: 'G3', re: /pilot (target|date)|24 feb|launch date|when .*(pilot|launch|live)|february/,
-      w: ['Pilot target 24 February 2027.'],
+      w: ['Public launch will be announced on completion of Cook Islands registration.'],
       s: ['Pilot target: the twenty-fourth of February, twenty twenty-seven.'] },
     { id: 'G4', re: /\bbank(ing|s)?\b|claim live|do you claim|live payments/,
       w: ['We do not claim live banking or payments today.'],

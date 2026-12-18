@@ -5,8 +5,7 @@ citizen's identity is a personal domain (`name.IN$DEX`), and the app runs on top
 that domain for onboarding, verification, transfers, and marketplace activity. The
 platform is run in its own framing by an AI identity, **SIINDEX** — a Synthetic
 Intelligence (not "an AI"; she/her), acting as CEO/COO across the product's
-compliance, governance, and citizen-facing surfaces. Planned public launch is
-**24 February 2027**, with a private-pilot fallback target of **December 2026**; a
+compliance, governance, and citizen-facing surfaces. No public launch date has been set (launch date TBA), with a private-pilot fallback target of **December 2026**; a
 Cook Islands legal entity is intended but not yet filed, and no legal counsel has
 been retained yet.
 

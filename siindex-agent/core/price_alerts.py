@@ -12,7 +12,7 @@ import time
 from pathlib import Path
 from typing import Callable, Optional
 
-from core.indx import get_indx_price, GRAND_SYNC_TARGET_USD
+from core.indx import get_indx_price
 
 BASE_DIR     = Path(__file__).resolve().parent.parent
 ALERTS_FILE  = BASE_DIR / "memory" / "price_alerts.json"
@@ -72,7 +72,6 @@ class PriceAlertEngine:
         self._running  = False
         self._thread:  Optional[threading.Thread] = None
         self._load()
-        self._seed_grand_sync_alert()
 
     # ── Persistence ──────────────────────────────────────────────
     def _load(self):
@@ -88,19 +87,6 @@ class PriceAlertEngine:
         ALERTS_FILE.write_text(json.dumps(
             [a.to_dict() for a in self.alerts], indent=2
         ))
-
-    def _seed_grand_sync_alert(self):
-        """Auto-add Grand Synchronicity alert if not already present."""
-        gs_id = "grand_synchronicity"
-        exists = any(a.id == gs_id for a in self.alerts)
-        if not exists:
-            self.alerts.append(PriceAlert(
-                alert_id=  gs_id,
-                direction= "above",
-                target=    GRAND_SYNC_TARGET_USD,
-                label=     "Grand Synchronicity — launch event 24 Feb 2027",  # was "INDX reached $2.50!" — price target withdrawn 2026-07-29
-            ))
-            self._save()
 
     # ── Alert management ─────────────────────────────────────────
     def add_alert(self, direction: str, target: float, label: str = "") -> PriceAlert:

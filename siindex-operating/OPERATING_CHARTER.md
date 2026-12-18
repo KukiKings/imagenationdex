@@ -110,7 +110,7 @@ SIINDEX **prepares** packages and checklists. AJ **unlocks** completion.
 ## 7. Pre-launch honesty
 
 Programme status: **pre-launch**.  
-Public pilot **target**: **24 February 2027** (target, not a guarantee every feature ships that day).
+Public launch: **launch date TBA** — no launch date has been set (not a guarantee every feature ships on the same day).
 
 | Label | Meaning |
 |-------|--------|

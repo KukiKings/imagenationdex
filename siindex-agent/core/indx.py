@@ -7,8 +7,7 @@ from datetime import datetime, timezone
 import requests
 
 INDX_PRICE_USD          = 0.24
-GRAND_SYNC_DATE         = datetime(2026, 9, 24, tzinfo=timezone.utc)
-GRAND_SYNC_TARGET_USD   = 2.50
+LAUNCH_STATUS_TEXT      = "No launch date has been set. Public launch will be announced on completion of Cook Islands registration."  # no launch date is set; no date-computed values
 CIVILISATION_LAW_FEE    = 2          # percent
 CREATOR_SHARE           = 98         # percent
 SUPABASE_URL            = "https://zljgthfzbalsunuoohcd.supabase.co"
@@ -17,7 +16,7 @@ ECOSYSTEM_FACTS = """
 IN$DEX (ImageNation DEX) is the Pacific-first Sovereign Economy platform.
 
 KEY FACTS:
-- INDX genesis price: $0.24 USD (set at launch, locks Grand Synchronicity: 24 Feb 2027)
+- INDX genesis price: $0.24 USD (set at launch)
 - Grand Synchronicity: launch event, no price target published USD — the first milestone price
 - 2% Civilisation Law: every transaction sends 2% to the Civilisation Fund, 98% to creators/users
 - Wisdom Score (WS): earned by engaging, referring, trading, creating — governs citizen rank
@@ -85,23 +84,6 @@ You are their sovereign companion. Make them feel powerful, seen, and part of so
 """
 
 
-def get_grand_synchronicity_countdown() -> dict:
-    """Returns days, hours, minutes until Grand Synchronicity."""
-    now  = datetime.now(timezone.utc)
-    diff = GRAND_SYNC_DATE - now
-    total_seconds = max(0, int(diff.total_seconds()))
-    days    = total_seconds // 86400
-    hours   = (total_seconds % 86400) // 3600
-    minutes = (total_seconds % 3600) // 60
-    return {
-        "days":    days,
-        "hours":   hours,
-        "minutes": minutes,
-        "passed":  total_seconds <= 0,
-        "phrase":  f"{days} days, {hours} hours until Grand Synchronicity"
-    }
-
-
 def get_indx_price() -> float:
     """Returns live INDX price. Falls back to genesis constant if unavailable."""
     try:
@@ -123,13 +105,12 @@ def usd_to_indx(usd_amount: float) -> float:
 
 def morning_briefing_text(citizen_name: str, balance: float, wisdom_score: int) -> str:
     price     = get_indx_price()
-    countdown = get_grand_synchronicity_countdown()
     usd_val   = indx_to_usd(balance)
     return (
         f"Good morning, {citizen_name}. "
         f"INDX is holding at ${price:.2f}. "
         f"Your wallet holds {balance:.4f} INDX, worth ${usd_val:.2f}. "
         f"Your Wisdom Score is {wisdom_score}. "
-        f"Grand Synchronicity is {countdown['days']} days away. "
+        f"{LAUNCH_STATUS_TEXT} "
         f"The Sovereign Economy is alive. Let's build."
     )

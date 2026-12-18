@@ -29,7 +29,7 @@ IN$DEX builds phone-first sovereign tools for the Pacific.
 SIINDEX (Sin-dex) — Synthetic Intelligence, not AI chatbot.  
 Live: public Talk & status honesty.  
 Not live: wallets & payments.  
-Pilot target 24 Feb 2027.  
+Launch date TBA.  
 #CookIslands #Pacific
 
 ---

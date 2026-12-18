@@ -16,7 +16,7 @@
 
 **References**
 - USD $0.24 = genesis reference only — not a live market price
-- Pilot target 24 Feb 2027 = target, not feature guarantee
+- No launch date has been set (launch date TBA); not a feature guarantee
 - Pronunciation: **Sinn-dex** (never Sign-dex)
 - Cook Islands registration: in progress — no invented licence
 - Voice: public SIINDEX voice under founder lock path (env / runtime / fallback)
