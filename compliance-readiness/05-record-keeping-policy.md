@@ -24,7 +24,7 @@ All records below are retained for a **minimum of 7 years** from the date of the
 - **Backups:** automated daily backups within the same Australian region.
 
 ## 4. Access
-Access to compliance records is restricted to the Compliance Officer and personnel with a documented need; every access to sensitive record classes is itself logged. Records are producible to AUSTRAC on lawful request in readable form within required timeframes.
+Access to compliance records is restricted to the Compliance Officer and personnel with a documented need; every access to sensitive record classes is itself logged.
 
 ## 5. Destruction
 No compliance record is destroyed before the 7-year minimum. Destruction after expiry requires Compliance Officer sign-off and is logged.

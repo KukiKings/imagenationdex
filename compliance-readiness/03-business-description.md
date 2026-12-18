@@ -1,5 +1,4 @@
 # Business Description — IN$DEX
-**For AUSTRAC registration** · Draft 0.2 · 14 July 2026 · **Status: DRAFT — legal review required**
 **Entity:** Arthur Henry (sole trader) t/a Image Nation Decentralised Exchange · ABN 95 579 343 955 · AAN 263945366
 
 ---

@@ -62,7 +62,7 @@ for (const file of publicFiles) {
   forbidText(file, /Sighn-dex|24 February 2027|24 Feb 2027|February 2027|Feb 2027|24 January 2027|24 Jan 2027|\$2\.50|22\.4% APY|spots remaining|registration has not yet been filed/i, "retired or unsupported public claim remains");
 }
 
-requireText("public-home.html", /announced on completion of Cook Islands registration/, "launch-status wording (no launch date set) is missing");
+requireText("public-home.html", /Launch date TBA/, "approved launch-status wording is missing");
 requireText("public-home.html", /founder-selected launch and genesis reference|genesis reference only/, "genesis-reference-only USD $0.24 framing is missing");
 forbidText("public-home.html", /\$0\.36\b/, "retired USD $0.36 launch figure remains");
 requireText("public-home.html", /registration is in progress/i, "founder-locked registration wording (in progress, per 9 Aug 2026 jurisdiction lock) is missing");

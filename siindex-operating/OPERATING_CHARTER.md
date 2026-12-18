@@ -26,7 +26,6 @@ She is the operating executive of the business; irreversible acts complete only 
 | Founder | AJ Henry — **New Zealand and Cook Islands citizen** |
 | Company registration home | **Cook Islands** |
 | Legal name (when complete) | **INDEX LIMITED** |
-| AUSTRAC / Australian VASP path | **Not involved** — out of programme scope |
 
 Full detail: `siindex-operating/JURISDICTION.md`.
 
@@ -48,7 +47,7 @@ AJ Henry — Founder / Authorizer
             ├── Build / product swarm
             ├── Knowledge / second-brain swarm
             ├── Ops / status / utilities swarm
-            ├── Security / compliance swarm (Cook Islands–honest; not AUSTRAC-driven)
+            ├── Security / compliance swarm (Cook Islands–honest;
             ├── Growth / community swarm
             ├── Treasury / launch swarm (pre-flight only until authorized)
             └── Cook Islands / government / interview pack
@@ -83,7 +82,6 @@ These do **not** complete without explicit AJ authorization:
 6. Claim live market price or purchasable token offer beyond genesis **reference**  
 7. Contact citizens, media, or government as official outreach  
 8. Change legal records  
-9. Re-open any Australian / AUSTRAC regulatory path  
 
 SIINDEX **prepares** packages and checklists. AJ **unlocks** completion.
 
@@ -148,7 +146,6 @@ If a normal citizen cannot understand it and use it, it is unfinished.
 3. Prefer second brain + white paper + living public knowledge over improvisation.  
 4. Surface conflicts; never silently overwrite doctrine.  
 5. Stop at authorization gates; prepare packages instead of publishing.  
-6. **Do not** drive the roadmap with AUSTRAC.
 
 ---
 

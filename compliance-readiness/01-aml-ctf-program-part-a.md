@@ -1,6 +1,5 @@
 # AML/CTF Program — Part A: Risk & Governance
 **Entity:** Arthur Henry (sole trader), trading as Image Nation Decentralised Exchange (IN$DEX)
-**ABN:** 95 579 343 955 · **AUSTRAC AAN:** 263945366 · **Version:** Draft 0.2 · 14 July 2026
 **Status: DRAFT — requires review by a licensed AML/CTF advisor before submission.**
 
 ---
@@ -62,7 +61,6 @@ Monitoring is implemented through the PQSI tiered-alert framework, applied to ev
 
 | Report | Trigger | Process |
 |---|---|---|
-| SMR (Suspicious Matter Report) | Any reasonable suspicion of ML/TF | Compliance Officer files with AUSTRAC within 3 business days (24h for terrorism financing); supporting evidence exported from the immutable event log |
 | TTR (Threshold Transaction Report) | Physical currency ≥ AUD $10,000 | Not currently applicable (no cash acceptance); procedure retained in case cash agents are introduced |
 | IFTI | Every international funds/VA transfer instruction | Automated report generation per corridor transfer; filed within 10 business days |
 | Annual Compliance Report | Yearly | Self-assessment by Compliance Officer |
@@ -79,4 +77,4 @@ Per `05-record-keeping-policy.md`: all transaction records, customer identificat
 Current staffing is founder-only; training obligation applies to the founder and any future staff/agents: AML/CTF induction before system access, annual refresher, corridor-specific typology training. Training records kept 7 years.
 
 ## 9. Program Change Control
-Any change to this Program requires the Compliance Officer's written sign-off, is version-numbered, and is logged to the Decision Ledger. AUSTRAC enrolment details updated within 14 days of any material change.
+Any change to this Program requires the Compliance Officer's written sign-off, is version-numbered, and is logged to the Decision Ledger.

@@ -32,7 +32,6 @@ Bio-style open (“divine feminine / mana / Image Nation”) is **canon for bio*
 | **P0-C** | Living knowledge = sole public voice | No hallucinated live money | Live |
 | **P0-D** | needs-aj email → SMS | Every task asks AJ | Wired · Twilio secrets for live SMS |
 | **P0-E** | Cook Islands registration honesty | No false “incorporated” | In progress only |
-| **P0-F** | Jurisdiction = Cook Islands; AUSTRAC out | AJ lock | Locked in JURISDICTION.md |
 | **P0-G** | Public pilot date **24 Feb 2027** | Date hygiene | Living knowledge OK · sweep residual HTML |
 | **P0-H** | Staged authority language | CEO/COO under AJ | Living knowledge |
 
@@ -124,7 +123,6 @@ Agents continue other work; do not invent “live” around blockers.
 - Full Aethir/io.net product integration  
 - Live Solana Pay / x402 / accounts  
 - MoonPay (rejected — centralised)  
-- AUSTRAC path (closed)  
 
 ---
 

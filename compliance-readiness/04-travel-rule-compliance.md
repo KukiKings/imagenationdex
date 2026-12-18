@@ -15,7 +15,7 @@
 | Unique transaction reference | Solana transaction hash + internal reference |
 
 ## 2. Transmission
-- **VASP-to-VASP:** transfer data exchanged via TRISA / OpenVASP protocol messaging before settlement; receiving VASP identified against the (now public) AUSTRAC VASP register where domestic.
+- **VASP-to-VASP:** transfer data exchanged via TRISA / OpenVASP protocol messaging before settlement;
 - **Self-hosted wallets:** ownership attestation required before first transfer (cryptographic signature test, micro-deposit verification, or statutory declaration), with sanctions pre-flight on the address.
 - **Privacy approach:** identity data is transmitted point-to-point to the counterparty VASP as required by law; it is not published on-chain. Certain compliance attestations use zero-knowledge proofs so verification can occur without exposing underlying documents.
 

@@ -10,7 +10,7 @@
 
 **Dual entity structure:**
 - Cook Islands entity — protocol, INDX token, IP, global operations
-- Australian ABN entity ("Image Nation Decentralised Exchange") — regulated, [[austrac|AUSTRAC]]-registered operations serving Australian customers; ABN registered, Pty Ltd status not yet confirmed
+- ABN registered, Pty Ltd status not yet confirmed
 
 **Personal significance:** The Cook Islands NZ remittance corridor (`remittance.html`) is now a personal corridor for AJ, not just a commercial target — the Pacific-first identity of IN$DEX is anchored in the founder's own nationality.
 

@@ -44,7 +44,7 @@ The order's wording contained claims the repo does not support. The application 
 - Live: the website and information-only tools above.
 - Not live: accounts, wallets, payments, Pay, remittance, token distribution, public trading, domain issuance.
 - Launch: no launch date has been set. Public launch will be announced on completion of Cook Islands registration.
-- AUSTRAC does not apply. No government licence or approval is claimed.
+- No government licence or approval is claimed.
 
 **Contact:** Arthur John Henry · imagenationdex.com
 

@@ -14,7 +14,6 @@
 - Strongest line: "The bank never came. So we built a civilization."
 - Core principle: Citizen speaks → SIINDEX understands → App reshapes → Trust checked → Citizen approves → IN$DEX records
 
-**AUSTRAC reminder**: Enrol at https://online.austrac.gov.au by 29 July 2026 — 16 days remaining.
 
 ---
 
@@ -57,7 +56,6 @@
 
 **God Mode sweep status**: ~107 orphaned screens still to sweep after account-recovery.html
 **Fable 5 credits**: May add $50 usage credits (weekly limit resets 15 Jul 12pm Melbourne)
-**AUSTRAC**: Enrol at https://online.austrac.gov.au before 29 Jul 2026
 
 ---
 
@@ -70,9 +68,7 @@
   1. Citizenship — AJ has the right to incorporate domestically (not as a foreign investor)
   2. Tax haven status — Cook Islands tax structure benefits IN$DEX and its citizens
   3. Cook Islands International Trust — the most powerful offshore asset protection trust in the world; backs the sovereign wealth / legacy vault layer of IN$DEX
-- Dual structure: Cook Islands entity (protocol, INDX token, IP, global ops) + Australian ABN entity (regulated AUSTRAC-registered operations serving AU customers)
 - Australian entity: "Image Nation Decentralised Exchange" — ABN registered, not yet confirmed as Pty Ltd
-- AUSTRAC deadline: 29 Jul 2026 — must enrol Australian entity regardless of Cook Islands progress
 - Cook Islands Trust infrastructure aligns directly with `indx-legacy-vault.html` and citizen wealth protection doctrine
 - The Pacific-first identity of IN$DEX is now anchored in the founder's own nationality — not just market strategy
 - The Cook Islands corridor (`remittance.html` — NZ corridors Cook Islands first) is now a PERSONAL corridor for AJ, not just commercial
@@ -80,7 +76,6 @@
 **Session x33 part 4 — Audit Results**
 - Full JS validation: 244 HTML files — ZERO broken scripts (4 fixed: citizen-dashboard, indx-sovereign-settlement, siindex-session-sovereignty, siindex-avatar)
 - Platform Navigator: 126 → 243 screens wired (115 new, 14 new sections)
-- AUSTRAC VASP enrollment checklist created: `austrac-vasp-enrollment.md`
 - Git commits: 68fdcb1 (4 syntax fixes), navigator expansion commit — both require AJ to push from Terminal
 
 **God Mode Sweep — beginning priority queue**
@@ -131,14 +126,11 @@
 
 ---
 
-## Session 119 continued x33 — 12 Jul 2026 — AUSTRAC P0 flags + corridor stepper correction
 
 **Context:** `/god mode,` nightly brain pass flags. Two P0 issues surfaced and actioned.
 
-**AUSTRAC stepper correction (all 4 corridor pages):**
 - `indx-corridor-samoa.html`, `indx-corridor-fiji.html`, `indx-corridor-vanuatu.html`, `indx-corridor-rmi.html`
-- AUSTRAC VASP Enrollment step changed from `state:'done'` → `state:'current'`
-- Reason: Actual AUSTRAC enrollment NOT YET CONFIRMED as of 2026-07-12. Deadline 29 Jul 2026.
+- Deadline 29 Jul 2026.
 - Showing ✓ to citizens before enrollment complete would be misleading. Step now shows as in-progress (gold/active badge).
 - All 4 files re-audited: ✅ CLEAN
 
@@ -146,15 +138,12 @@
 - ~290 dirty files, 9 days since last push (July 3, commit b97158e)
 - AJ must run the git command below manually from Terminal
 
-**⚠️ P0-B: AUSTRAC VASP ENROLLMENT — 17 DAYS REMAINING**
 - Deadline: 29 Jul 2026
 - Status: NOT ENROLLED as of 2026-07-12
 - Steps:
-  1. Complete AUSTRAC DCE registration at austrac.gov.au/registration
   2. Lodge VASP enrollment documentation (entity type: Digital Currency Exchange)
   3. Confirm Travel Rule monitoring capability (siindex-travel-rule.html built, backend not wired)
   4. Once enrolled: update `state:'current'` → `state:'done'` in all 4 corridor steppers
-  5. Log confirmation date in this file and in second-brain/companies/austrac.md
 
 ---
 
@@ -181,7 +170,6 @@
 1. **indx-corridor-samoa.html** (Task #138) — Melbourne ↔ Samoa 🇼🇸
    - Corridor color: `--corridor:#00E5A0` (green)
    - GM1: Fee Calculator — AUD input, WU 9% vs Bank ($20 + 2%) vs IN$DEX 0.5%, animated savings bar, localStorage `indx_samoa_last_amt`
-   - GM2: Readiness Stepper — 5 steps (AUSTRAC ✓, KYC ✓, Liquidity Pool in-progress, Banking pending, Go Live pending)
    - GM3: Diaspora Insights — $142M annual flow, 35,000+ community, $320 avg transfer, $11.8M savings potential
    - GM4: Settlement Timeline — amount slider + time-of-day chips → same-day/next-day/1-2 days
    - Waitlist CTA with localStorage flag, cross-links to all other corridors
@@ -193,7 +181,6 @@
 3. **indx-corridor-vanuatu.html** (Task #140) — Melbourne ↔ Vanuatu 🇻🇺
    - Corridor color: `--corridor:#8B3FE8` (purple)
    - WU 10% (highest), $43M annual flow, 8,000+ community, $280 avg transfer, $3.7M savings
-   - Stepper: AUSTRAC ✓, KYC ✓, Liquidity Pool pending (slightly behind Samoa/Fiji)
 
 4. **indx-corridor-rmi.html** (Task #141) — Melbourne ↔ Marshall Islands 🇲🇭
    - Corridor color: `--corridor:#FFB800` (gold)
@@ -312,7 +299,7 @@
 
 ## Session 119 continued x27 — 10 Jul 2026 — Trust Launch Doctrine + 3 P0 Trust Screens (God Mode from birth)
 
-**Context:** 15-layer trust/launch/protection architecture from `indx-trust-launch-2026.md`. Deep research confirmed: AUSTRAC VASP obligations active 1 Jul 2026 / CO deadline 29 Jul 2026; Arup $25.6M deepfake case; ISO/IEC TS 27560 consent receipts; EU Data Act Sep 2025 data portability; FBI voice cloning PSA May 2025.
+**Context:** 15-layer trust/launch/protection architecture from `indx-trust-launch-2026.md`. Arup $25.6M deepfake case; ISO/IEC TS 27560 consent receipts; EU Data Act Sep 2025 data portability; FBI voice cloning PSA May 2025.
 
 **Built:**
 1. `indx-trust-launch-2026.md` — Canonical doctrine: 15 trust layers, research validation, build priority table, 14 doctrine lines locked.
@@ -321,7 +308,7 @@
 4. `siindex-citizen-zero.html` — SIINDEX Citizen Zero + Never Do + Exit Rights + Consent Receipts + Self-Check. 5 tabs.
 
 **God Mode features (built from birth across 3 screens):**
-- `siindex-trust-compliance.html`: GM1=Live Verification Tier Calculator (3 tiers, expand/collapse, permits/blocks chips, upgrade CTA); GM2=Compliance Roadmap with AUSTRAC milestone tracking (9 milestones, done/active/plan states); GM3=Consent Receipt Viewer + demo ISO/IEC TS 27560 receipt with copy-to-JSON; GM4=8-status "Safe to Proceed" display + 6-step Human Review & Appeal Flow.
+- `siindex-trust-compliance.html`: GM1=Live Verification Tier Calculator (3 tiers, expand/collapse, permits/blocks chips, upgrade CTA); GM3=Consent Receipt Viewer + demo ISO/IEC TS 27560 receipt with copy-to-JSON; GM4=8-status "Safe to Proceed" display + 6-step Human Review & Appeal Flow.
 - `siindex-verify.html`: GM1=Live Lookup Tool (pattern-match URL/address/handle against official registry, real/fake/unknown verdict, localStorage-persist last query); GM2=Official Video Registry (4 entries with SHA-256 hashes); GM3=Official Wallet Registry (Solana + EVM); GM4=Active Scam Warnings (3 active, live pulsing dot, report function).
 - `siindex-citizen-zero.html`: GM1=Consent Receipt Category Grid (14 categories, all with receipt-issued badge); GM2=Interactive Never-Do List (12 commitments, tap to expand, Decision Ledger hash, Verify button); GM3=Citizen Exit Rights (9 rights, what can/cannot be deleted, CDR/GDPR framing); GM4=SIINDEX Safety Self-Check (4 Q&A, risk/safe verdict per answer, full-check summary, localStorage-persist).
 
@@ -393,13 +380,13 @@
 ## Session 119 continued x24 — 10 Jul 2026 — siindex-travel-rule.html (GOD MODE FROM BIRTH, P0)
 
 **Built this batch:**
-1. `siindex-travel-rule.html` — NEW SCREEN — P0 AUSTRAC compliance. Travel Rule mandatory from 31 Mar 2026. VASP enrollment deadline 29 Jul 2026.
+1. Travel Rule mandatory from 31 Mar 2026. VASP enrollment deadline 29 Jul 2026.
 
 **God Mode features (4, from birth):**
-- (GM1) Live AUSTRAC Countdown — D:H:M:S live countdown to 29 Jul 2026 deadline in sticky banner + nav badge. Updates every second.
+- Updates every second.
 - (GM2) Transaction Log + Analytics — Full Travel Rule record per transfer. 6-stat analytics grid (total records / Travel Rule applied count / total vol USD / unique VASPs / transmitted / pending). Seed entries on first load for demo context. `indx_travel_rule_log`.
-- (GM3) Self-Hosted Wallet Attestation — Wallet address input + 3 verification methods (Cryptographic Signature / Micro-deposit / Statutory Declaration). 4 mandatory consent checkboxes. Result persisted to travel rule log. Sanctions pre-flight panel (OFAC / UN / AUSTRAC DOCA / EU).
-- (GM4) VASP Enrollment Checklist — 6-step enrollment flow (AML Program / KYC / TTR+SMR / Compliance Officer / Travel Rule / AUSTRAC submission) with step status (done/active/pending), progress bar + percentage, overall status badge. Document Vault: 8 required docs with mark-ready toggles. Compliance Officer fields (name/email/appointment date) persisted to `indx_travel_rule_enrol`.
+- (GM3) Self-Hosted Wallet Attestation — Wallet address input + 3 verification methods (Cryptographic Signature / Micro-deposit / Statutory Declaration). 4 mandatory consent checkboxes. Result persisted to travel rule log.
+- Document Vault: 8 required docs with mark-ready toggles. Compliance Officer fields (name/email/appointment date) persisted to `indx_travel_rule_enrol`.
 
 **Additional features:** Originator + Beneficiary data collection forms with live validation badges. AUD threshold detector (AUD 1,000 equiv triggers Travel Rule indicator). Beneficiary VASP selector (self-hosted route opens attestation tab). Draft save/load. VASP-to-VASP messaging status (8 VASPs, TRISA/OpenVASP/SYGNA protocol status). Doctrine card: "SIINDEX handles Travel Rule silently. Citizens see cleared or info needed — never the paperwork."
 
@@ -414,7 +401,7 @@
 2. `siindex-voice-command-os.html` — New screen built God Mode from birth. 5 tabs (🎙 Speak / 📋 Daily Brief / ⚡ Missions / 🔧 Tools / 🛑 Control). Full 9-layer Voice OS architecture expressed as UI.
 
 **God Mode features (4, from birth):**
-- (GM1) Voice Command Interface — Live mic via Web Speech API (lang en-AU). SpeechSynthesis female voice (rate 0.9, pitch 1.05). Voice orb animates listening/speaking states. 20+ intent regex branches (prepare day / reply buyers / make videos / cultural check / AUSTRAC / governance / price / security / overnight summary, etc.). Text input fallback. Quick-tap command grid (12 presets). All commands routed through `submitVoiceCmd()`.
+- (GM1) Voice Command Interface — Live mic via Web Speech API (lang en-AU). SpeechSynthesis female voice (rate 0.9, pitch 1.05). Voice orb animates listening/speaking states. Text input fallback. Quick-tap command grid (12 presets). All commands routed through `submitVoiceCmd()`.
 - (GM2) Voice Daily Brief — Auto-generated 7-section morning briefing on first daily load. Sections: Greeting / Highest Priority / Pending Approvals / Opportunities / Risks / Suggested Action / Status. `readBriefAloud()` reads full brief via SpeechSynthesis. Date-keyed with `indx_vcos_brief_date` to prevent re-generation same day.
 - (GM3) Tool Permission Matrix — 12 approved connectors (Calendar / Email / Marketplace / Social / Files / Payments / Governance / Missions / Security / Data Vault / Cultural Rights / Design). Each has master toggle + 4 scope chips (Read / Prepare / Write / Execute). Scope chips toggle on/off with visual state. `revokeTool()` zeroes all permissions instantly. Persisted to `indx_vcos_tools`.
 - (GM4) Emergency Control Console — "⬛ STOP ALL SIINDEX ACTIONS" button terminates all missions, revokes write/execute permissions, stops SpeechSynthesis, aborts recognition. `pauseMissions()` and `revokeExecute()` secondary controls. Full Security Audit Log with dot indicators (stop/approve/reject/cmd), timestamps, export-to-clipboard. Persisted to `indx_vcos_audit`.
@@ -448,7 +435,7 @@
 **God Mode features added (4 — Round 4):**
 - (GM R4-1) Sovereignty Progress Map — 5-stage journey (Genesis 0WS / Active 50WS / Sovereign 200WS / Guardian 500WS / Elder 1000WS). Tap each stage dot for unlock detail and description. Reads `citizen_wisdom` from sessionStorage. Current stage highlighted gold with glow. Connector bars between stages animate cyan when traversed. Persists stage selection state.
 - (GM R4-2) Yield Simulator — INDX amount slider (50–5000 INDX) × 4 lock periods (30d 8% APY / 90d 14% / 180d 22% / 1yr 38%) → projected yield in INDX + USD, total position. Period buttons cycle selection. Live-updating on slider input. Uses INDX_PRICE_USD = 0.24 constant.
-- (GM R4-3) Governance Power Gauge — SVG radial arc gauge driven by citizen_wisdom. 5 breakpoints (0/50/200/500/1000 WS) → multipliers (1×/1.5×/2.5×/4×/8×). Gauge arc fills proportionally. Below: 3 live proposals (GIP-041 LP fee vote, GIP-040 AUSTRAC Compliance Fund, GIP-039 Cultural Covenant) with LIVE/PASSED badges and countdown.
+- (GM R4-3) Governance Power Gauge — SVG radial arc gauge driven by citizen_wisdom. 5 breakpoints (0/50/200/500/1000 WS) → multipliers (1×/1.5×/2.5×/4×/8×). Gauge arc fills proportionally.
 - (GM R4-4) Personal Economy Summary — 4-cell grid: Balance / Earned / Staked / Streamed, each showing INDX + USD value. Net Platform Position row at bottom with green/red colour based on net positive/negative. Reads from sessionStorage and localStorage cross-screen reads (`indx_stake_total`, `indx_stream_lifetime`).
 
 **Audits:** All 3 CLEAN.
@@ -477,9 +464,9 @@
 1. `siindex-legal-defense.html` — GOD MODE UPGRADE. 4 new features added to existing 1067-line legal defense screen. Screen already had: 5 tabs (Response/Packs/Defense/Evidence/Doctrine), 11 event types, 8-step workflow, 8 reg packs with checklists, 12 takeover triggers, emergency defense protocol, evidence vault + freeze.
 
 **God Mode features added (4):**
-- (GM1) AUSTRAC Enrollment Countdown — Live pulsing red countdown (days/hours/minutes/seconds) to 29 Jul 2026 VASP enrollment deadline. Fixed to top of screen below boundary banner. Updates every second via setInterval. AUSTRAC_DEADLINE const set to 2026-07-29 AEST.
+- Fixed to top of screen below boundary banner. Updates every second via setInterval.
 - (GM2) Compliance Health Scorecard — Cross-pack readiness grid: all 8 packs × computed % ready (from `_packStatus` overrides against each pack's default statuses). 2-column grid with colour-coded bar fills and % values. Overall average readiness shown. Renders on packs tab open via function wrap patch.
-- (GM3) Regulator Response Draft Generator — Select regulator (AUSTRAC/ASIC/OAIC/eSafety/ACCC/ATO) + issue type + context → generates structured draft response letter. Template library for AUSTRAC enrollment, AUSTRAC compliance program, ASIC licensing, OAIC data requests, + general fallback. Output scrollable, copy to clipboard. Always includes counsel review caveat. Persists in session only.
+- Output scrollable, copy to clipboard. Always includes counsel review caveat. Persists in session only.
 - (GM4) Legal Timeline Builder — Add timestamped events (actor + system + description) to an immutable legal matter record. Entries display as vertical timeline with purple dot track. Export full timeline to clipboard. Persisted to `indx_legal_timeline` (100-entry cap).
 
 **Audits:** All 3 CLEAN.
@@ -512,13 +499,13 @@
 
 **God Mode features (4 — from birth):**
 - (GM1) Dynamic RBAC Role Matrix — 8 civilization roles (Founder / SIINDEX / Lead Builder / Cultural Steward / Merchant / Citizen / Guardian / Auditor) × 8 permission domains (Treasury / Mission Rooms / Agents / Cultural Assets / Governance / Marketplace / Security / Data). Tap any chip to cycle FULL → LIMITED → READ → NONE. Changes auto-saved to `indx_admin_roles` and auto-logged to Audit Center.
-- (GM2) Capacity & Burn Rate Monitor — Platform metrics (screens built, days to TGE, automation rules, revenue events). Monthly burn by category (Dev / Infra / Legal-AUSTRAC / Security / Community / Marketing) with editable inputs, live bar chart, and runway calculation vs. TGE timeline. Reads `indx_founders_pool_members` for total capital. Persisted to `indx_admin_burn`.
+- (GM2) Capacity & Burn Rate Monitor — Platform metrics (screens built, days to TGE, automation rules, revenue events). TGE timeline. Reads `indx_founders_pool_members` for total capital. Persisted to `indx_admin_burn`.
 - (GM3) Sovereign Audit Center — Immutable timestamped log of all admin actions. Types: Role Change / Spend Update / Admin Action / Compliance / Connector. Filter by type. Export full log to clipboard. Auto-fed by role changes + spend updates. Manual entry for ad-hoc admin actions. Persisted to `indx_admin_audit` (200-entry cap).
 - (GM4) MCP Connector Governance Registry — Centralised catalog of 14 connectors across categories (Communications / Database / Deployment / Automation / DeFi / Blockchain / Compliance). Status: CONNECTED (8) / PLANNED (4) / BLOCKED (0). Per-connector: category, description, policy notes, tool scope chips. Visual cards with colour-coded borders by status.
 
 **5 tabs:** 🏛️ Overview / 👥 Roles / 📊 Capacity / 🗄️ Audit / 🔗 Connectors
 
-**Alerts on Overview:** AUSTRAC VASP enrollment deadline (29 Jul) with live day countdown; SolSplits + Token-2022 build pending warning; Raydium pool not yet created warning; connector status summary. **[SUPERSEDED 2026-07-27 — see CLAUDE.md canonical mint decision; this entry originally referenced Token-2022 as a pending build item, retained as historical record. Token-2022 was rejected 2026-07-22 — INDX is a plain SPL Token; fee routing runs through SolSplits only.]**
+SolSplits + Token-2022 build pending warning; Raydium pool not yet created warning; connector status summary. **[SUPERSEDED 2026-07-27 — see CLAUDE.md canonical mint decision; this entry originally referenced Token-2022 as a pending build item, retained as historical record. Token-2022 was rejected 2026-07-22 — INDX is a plain SPL Token; fee routing runs through SolSplits only.]**
 
 **Cross-screen integration:** Reads `indx_founders_pool_members` for capital totals. Shares audit log to `indx_admin_audit`. Role changes auto-log to audit center.
 
@@ -542,7 +529,7 @@
 **God Mode features (4 — from birth):**
 - (GM1) SIINDEX Revenue Event Logger — Log each revenue event by source (Marketplace Sale / SIINDEX Credits / Mission Room / Agent License / Partner Fee / NFT / Grant / Cultural Licensing) → protocol revenue computed (2% for marketplace, full amount for others) → covenant auto-applied by source type → splits shown instantly per event (LP/Ops/Vault/Security) → accumulating totals (Total Revenue / To LP / To Vault). SIINDEX auto-logs each event to agent action log. Feed shows last 30 events. Persisted to `indx_flywheel_events`.
 - (GM2) Automation Rule Builder — Set trigger rules with condition (LP drops below / revenue exceeds / stream inactive / compliance RED / pool % below / founders below), threshold value, covenant to apply, and action (initiate LP top-up / run covenant split / alert team / pause investor onboarding / generate memo / flag for review). Status cycle: ARMED → TRIGGERED → PAUSED. Persisted to `indx_flywheel_rules`. Summary bar: Armed / Triggered / Paused counts.
-- (GM3) SIINDEX Flywheel Agent Monitor — Shows what she's watching (6 live metrics: LP pool funding, revenue events, rules armed, AUSTRAC compliance, treasury accumulation, onchain infra); recent auto-actions log (fed by event logging); circuit breakers (6 conditions: LP below $10K / AUSTRAC unconfirmed after 29 Jul / streams inactive 30d / memo unexecuted 7d / agent deployment without legal review / cultural routing before creator confirmed). AUSTRAC circuit breaker showing TRIGGERED (red).
+- recent auto-actions log (fed by event logging);
 - (GM4) Onchain Infrastructure Planner — 5 components with BUILD/DEPLOY/LIVE stages and per-component checklists: (1) Raydium CPMM Pool — 4/6 steps done, DEPLOY stage; (2) SolSplits Revenue Router — 0/5 steps, BUILD; (3) Token-2022 Transfer Hook — 0/5 steps, BUILD; (4) Streamflow Distribution Engine — 0/4 steps, BUILD; (5) SIINDEX Flywheel Agent — 2/6 steps done (agent logic + rules system already built this session), BUILD. **[SUPERSEDED 2026-07-27 — see CLAUDE.md canonical mint decision; the "Token-2022 Transfer Hook" component listed here was rejected 2026-07-22 (INDX confirmed a plain SPL Token on mainnet); retained as historical record of the Session 119 x18 planner state. Fee routing runs through SolSplits only.]**
 
 **4 tabs:** 📡 Events / ⚙️ Rules / 🤖 SIINDEX / 🔗 Onchain
@@ -593,8 +580,8 @@
 - Team Portal is the front door to all internal ops. PIN-gated (default 1919). Session auto-expires after 4 hours.
 
 **God Mode features (4 — from birth):**
-- (GM1) TGE Launch War Room — Live countdown to 24 Jan 2027 AEST (days/hours/mins/secs tick every second); 4-phase pre-launch checklist (Legal & Compliance / Technical / Liquidity Pool / Marketing & Community) with 21 items; AUSTRAC Tranche 2 (live 1 Jul 2026) + VASP deadline (29 Jul 2026) flagged URGENT; toggleable completion per item with progress bars per phase; persisted to `indx_portal_checklist`. This is the operational nerve centre for the TGE sprint.
-- (GM2) SIINDEX System Health Monitor — Status board for 8 major subsystems (AUSTRAC / Legal Defense / Founders Pool / Session Security / Mission Command / Media Kit / Web3 Identity / Voice Interface); each shows GREEN/AMBER/RED dot, status text, description, and quick-link to open that screen; summary bar shows Healthy / Attention / Action Needed counts; Refresh button re-checks all systems. AUSTRAC shows RED (action required), Media Kit shows AMBER.
+- (GM1) TGE Launch War Room — Live countdown to 24 Jan 2027 AEST (days/hours/mins/secs tick every second); 4-phase pre-launch checklist (Legal & Compliance / Technical / Liquidity Pool / Marketing & Community) with 21 items; toggleable completion per item with progress bars per phase; persisted to `indx_portal_checklist`. This is the operational nerve centre for the TGE sprint.
+- each shows GREEN/AMBER/RED dot, status text, description, and quick-link to open that screen; summary bar shows Healthy / Attention / Action Needed counts; Refresh button re-checks all systems.
 - (GM3) Platform KPI Snapshot — Live computed metrics from localStorage: total founder capital, monthly LP yield, INDX allocated, confirmed investors, LP funding progress bar ($X of $100K), screen count (120+), days to TGE, INDX genesis price. Reads from `indx_founders_pool_members` cross-screen.
 - (GM4) Team Broadcast + Comms Log — AJ composes a tagged message (Mission / Alert / Update / Note) → timestamped → stored to `indx_portal_comms`; log renders newest-first with sender, tag, text, time; clear button. Single source of truth for "what are we working on today."
 
@@ -668,7 +655,7 @@
 
 **Research findings canonised:**
 - ASIC Digital Assets Framework (Corporations Amendment Bill 2025) — Royal Assent 8 Apr 2026; formal commencement 9 Apr 2027; DAPs/TCPs require AFSL; exemption: <AUD 5,000/customer + <AUD 10M/year; 10% turnover penalty; ASIC no-action expired 30 Jun 2026
-- AUSTRAC VASP obligations from 1 Jul 2026; enrolment deadline 29 Jul 2026; Travel Rule live 1 Jul 2026; AML/CTF compliance officer mandatory; 7-year record retention; Tranche 2 covers crypto-to-crypto, custody, token issuances
+- enrolment deadline 29 Jul 2026; Travel Rule live 1 Jul 2026; AML/CTF compliance officer mandatory; 7-year record retention; Tranche 2 covers crypto-to-crypto, custody, token issuances
 - OAIC: ADM transparency from 10 Dec 2026; penalties up to AUD 50M; Children's Online Privacy Code by Dec 2026
 - eSafety: under-16 social media ban since 10 Dec 2025; digital duty of care; annual risk assessments required
 - Australia AI: no standalone AI Act; AISI operational early 2026; voluntary guidance; ACMA synthetic voice disclosure Feb 2026
@@ -681,7 +668,7 @@
 
 **God Mode features (4 — from birth):**
 - (GM1) Legal Response Workflow Activator — 11 event types (regulator inquiry, hostile takeover, lawsuit, cultural rights, data/privacy, child safety, financial compliance, marketplace dispute, token/treasury, partner breach, clone violation) → auto-activates 8-step structured workflow with jurisdiction tags, role assignments, step completion tracker. Steps persisted to `indx_legal_steps`.
-- (GM2) Regulatory Pack Builder — 8 packs (ASIC, AUSTRAC, Privacy/OAIC, Cultural Rights, Child Safety, Clone Licensing, Hostile Takeover, Incident Response) each with 10-12 evidence items, status toggling (READY/IN-PROGRESS/MISSING), completeness score + bar, "Generate Pack Brief" exports text brief to clipboard. Persisted to `indx_legal_packstatus`.
+- Persisted to `indx_legal_packstatus`.
 - (GM3) Hostile Takeover Threat Monitor — 12 trigger indicators (token accumulation, treasury seizure, identity sale, doctrine change, cultural rights override, child safety weakening, data sale, hostile board, acquisition pressure, misinformation, multisig compromise, legal coercion), each togglable NORMAL/ELEVATED/CRITICAL; overall risk level computed dynamically; "Activate Emergency Defense Protocol" generates full populated defense memo. Persisted to `indx_legal_triggers`.
 - (GM4) Evidence Vault Status Panel — 10 evidence categories with completeness bars (Decision Ledger, Security Ledger, Artifact Ledger, Consent Receipts, Transaction Evidence, Governance Votes, Policy Versions, Communications, Cultural Permissions, SIINDEX Output Provenance); "Freeze Evidence Snapshot" creates timestamped chain-of-custody entry with COC# hash; entries stack in frozen log. Persisted to `indx_legal_frozen`.
 

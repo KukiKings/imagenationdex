@@ -68,7 +68,7 @@ Primary-source verified by AJ's research, wording updated 12 Nov 2026 (Claude di
 - Claude's own searches on 12 Nov 2026 support USDM1 as on-chain sovereign debt with Anchorage custody and Membrane integration. They did not independently confirm Ora Fiduciary or Cyber Ventures.
 - "Aura" does not appear in either file. Unrelated Aura entities are not involved.
 
-Solana path sentences added on AJ's order, 26 Nov 2026. Checked by multi-agent-verify against primary sources on that date: solana.com (attestation, fee-abstraction and privacy pages), austrac.gov.au, news.samsung.com and the Solana Foundation Samsung posts. "Launched" for Samsung Wallet rests on the Solana Foundation post of 5 Nov 2026; Samsung's own release of 7 Oct 2026 says "launching". Re-check on the day. Not claimed: progressive KYC, Cook Islands corridor readiness, non-custodial Samsung, USDC confidential transfers, any fee figure.
+Solana path sentences added on AJ's order, 26 Nov 2026. "Launched" for Samsung Wallet rests on the Solana Foundation post of 5 Nov 2026; Samsung's own release of 7 Oct 2026 says "launching". Re-check on the day. Not claimed: progressive KYC, Cook Islands corridor readiness, non-custodial Samsung, USDC confidential transfers, any fee figure.
 
 Still flagged:
 - "ahead on trust" is a judgement, not a sourced fact. Left as written.

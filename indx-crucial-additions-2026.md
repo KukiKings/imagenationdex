@@ -13,7 +13,7 @@
 ### 🔴 P0 — MUST BUILD (compliance / survival)
 
 #### 1. Travel Rule Compliance Screen — `siindex-travel-rule.html`
-**What research found:** AUSTRAC made the Travel Rule mandatory from 31 March 2026. All VASPs must collect and transmit originator + beneficiary information for qualifying virtual asset transfers. Self-hosted wallet verification now required. Enrollment deadline: **29 July 2026 (19 days away)**.
+All VASPs must collect and transmit originator + beneficiary information for qualifying virtual asset transfers. Self-hosted wallet verification now required. Enrollment deadline: **29 July 2026 (19 days away)**.
 
 **What's needed:** A dedicated screen showing:
 - Originator data collection flow (name, account, address)
@@ -28,7 +28,7 @@
 ---
 
 #### 2. VASP Enrollment Status Dashboard (add to siindex-legal-defense.html)
-The legal screen has an AUSTRAC countdown — but no VASP enrollment progress tracker. Need to add:
+Need to add:
 - Step-by-step VASP enrollment checklist (AML/CTF program, KYC, TTR/SMR procedures, Compliance Officer appointment)
 - Document upload placeholders
 - Status: Not Started / In Progress / Submitted / Enrolled
@@ -142,7 +142,7 @@ The legal screen has an AUSTRAC countdown — but no VASP enrollment progress tr
 
 - **Pacific remittance market:** $1.294B/yr, 9% avg cost, GDP dependency 28-43%. IN$DEX targets 0.5%. This is the mission.
 - **Solana agentic payments:** 65% share. SIINDEX is already positioned correctly.
-- **AUSTRAC enforcement:** Zero tolerance post-29 Jul 2026. Non-enrolled VASPs face immediate action.
+- Non-enrolled VASPs face immediate action.
 - **Cultural IP gap:** No platform enforces royalties at protocol level. IN$DEX can own this.
 - **Diaspora fintech:** No existing product serves Pacific diaspora at protocol level. This is the white space.
 
@@ -150,7 +150,6 @@ The legal screen has an AUSTRAC countdown — but no VASP enrollment progress tr
 
 ## NEXT SCREENS TO BUILD (priority order)
 
-1. `siindex-travel-rule.html` — P0 · AUSTRAC compliance
 2. `siindex-pacific-corridor.html` — P1 · Core market
 3. `siindex-elizaos-dashboard.html` — P1 · Agent infrastructure
 4. `siindex-cross-chain-bridge.html` — P1 · Wormhole integration
@@ -159,4 +158,3 @@ The legal screen has an AUSTRAC countdown — but no VASP enrollment progress tr
 
 ---
 
-*Research sources: Solana ecosystem roundups (May 2026), AUSTRAC Tranche 2 compliance guides, Pacific Ecommerce Initiative, Lowy Institute Pacific remittance research, Wormhole documentation, Greylock/Aspora announcement, Solana Agent Kit docs, elizaOS documentation.*

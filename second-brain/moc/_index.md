@@ -158,10 +158,8 @@ High-level summaries that link bodies of work together. Build these when a topic
 
 ### PQSI Supremacy Reframe + ~20 New Screens — 2026-07-10 (Session 118–119)
 - PQSI Supremacy Reframe ✅ (Session 118)
-- New screens, God Mode from birth: imagenation-design-studio, siindex-provenance-engine, siindex-sovereign-security, siindex-use-case-library, siindex-citizen-fluency-academy, indx-proof-insight-network, indx-genesis-builder-program, siindex-agent-civilization, indx-sovereign-ecosystem-layer, siindex-sovereign-services, siindex-sovereign-embodiment, siindex-sovereign-ip.html, siindex-legal-defense.html (new), siindex-voice-terminal (Voice Interface additions), siindex-team-portal.html (PIN-gated internal), indx-liquidity-flywheel.html, indx-flywheel-automation.html, siindex-civilization-admin-console.html, siindex-sovereign-developer.html, siindex-dev-portal.html, siindex-voice-command-os.html, siindex-travel-rule.html (P0 AUSTRAC), siindex-pacific-corridor.html (P1), home-v3.html (strategic homepage rebuild), siindex-trust-compliance.html, siindex-verify.html, siindex-citizen-zero.html
 - God Mode upgrade rounds: founders-pool.html (features 5–8), citizen-dashboard.html (R4), indx-sovereign-settlement.html, siindex-legal-defense.html (GM upgrade)
 - Full-site strategic audit (233 screens) ✅ — 5 P0 fixes: dead CTAs wired, index.html → home-v3.html, MemeDAO → Citizen Assembly sweep (~30 screens), price target removed from countdown screen (ASIC risk), "DeFi platform" → "Sovereign Digital Civilization" sweep (~15 screens). Final verification: 18/18 CLEAN.
-- See [[../companies/austrac|austrac]], [[../companies/solsplits|solsplits]], [[../companies/arup|arup]] (new orphan stubs, nightly pass 2026-07-11)
 
 ### P1 God Mode Batch — 2026-07-11 (Session 119 continued x29)
 - about.html ✅, send.html ✅, login.html ✅, governance.html ✅, marketplace.html ✅ (5 screens, 5 parallel Fable agents; about.html JS completed manually)
@@ -183,14 +181,13 @@ High-level summaries that link bodies of work together. Build these when a topic
 - See [[../companies/western-union|western-union]] (new orphan stub, nightly pass 2026-07-12)
 
 ### Session 119 continued x33 — 12 Jul 2026 (multi-part)
-- **AUSTRAC P0 flags + corridor stepper correction** — AUSTRAC VASP Enrollment step on all 4 Pacific corridor pages corrected `state:'done'`→`state:'current'` (enrollment not yet real); P0-A git backlog (~290 dirty files, 9 days since last push) and P0-B AUSTRAC deadline (17 days remaining) flagged for AJ
 - **Priority Wave Wire (Task #147)** ✅ — Navigator grows 89→126 screens (37 new); new "SIINDEX Intelligence Platform" section (18 screens) plus additions across Payments/Earn & Grow/Creator Economy/Identity & Governance
 - **God Mode: voice-wallet.html (Task #145)** ✅ — TTS Spoken Response, persistent command history, Quick-Send Favourites, live INDX rate badge; 🤖→⚛️ avatar fix sitewide
 - **wisdom-score.html (Task #146)** — confirmed already complete from prior session, audit ✅ CLEAN
 - **home-v2.html** — "Meet SIINDEX" section avatar images swapped to portrait renders
 - **🎉 INDX TOKEN MINTED ON SOLANA MAINNET** — Mint `9p9VMkgTEVdAeohk1zEuepvwBYUkzjnovMwwazyxsSEZ`, supply 100M, 6 decimals, minted via [[../companies/smithii|Smithii]] Token Creator, Freeze+Mint authority revoked (Update kept for metadata); full supply transferred personal wallet → INDX protocol wallet via Smithii Multisender, 12 Jul 2026
 - **Cook Islands Entity** — AJ confirmed as Cook Islands citizen; IN$DEX protocol entity to incorporate in [[../companies/cook-islands|Cook Islands]] (Cook Islands International Trust backs legacy vault layer), dual structure alongside Australian ABN entity ("Image Nation Decentralised Exchange")
-- **Full JS validation** — 244 HTML files, ZERO broken scripts (4 fixed); Platform Navigator 126→243 screens wired (115 new, 14 new sections); `austrac-vasp-enrollment.md` checklist created; 2 git commits pending AJ push from Terminal
+- **Full JS validation** — 244 HTML files, ZERO broken scripts (4 fixed); Platform Navigator 126→243 screens wired (115 new, 14 new sections); 2 git commits pending AJ push from Terminal
 
 ### God Mode Sweep — 5 Screens + 3 New SI Screens — 2026-07-13 (Session 119 continued x34)
 - imagenation-design-studio.html ✅ (God Mode R1 — Quick Launch Templates, Brief Save & History, Design Session Cost Estimator, Council Review Tracker)
@@ -210,12 +207,10 @@ High-level summaries that link bodies of work together. Build these when a topic
 - index.html — SIINDEX Core 24 → 25 screens
 - God Mode Audit Doctrine locked (12 dimensions): voice-first as the primary action; Trust Before Transaction required ahead of any money/listing/cultural-asset/vote/action; terminology replacements ("AI"→SIINDEX Synthetic Intelligence, "MemeDAO"→IN$DEX Citizen Governance, "no KYC"→progressive verification, "180+ countries"→Pacific-first corridors expanding, "no rug"→transparent supply + audits); 6 trust states; core principle loop: Citizen speaks → SIINDEX understands → App reshapes → Trust checked → Citizen approves → IN$DEX records; strongest line: "The bank never came. So we built a civilization."
 
-### Session 120 + AUSTRAC Enrolment + PWA Layer — 2026-07-14 (compiled by nightly pass from git log — ⚠️ no memory.md session entry exists for most of this)
 - **Session 120** (commit 51ef6c3) — citizen-profile wiring, Wallet nav, merchant-coach 430px, AUD fixes; touched citizen-profile, listing-detail, order-status, search, feed, merchant-coach, sovereign-id, trust-before-transaction
-- **✅ AUSTRAC ENROLMENT SUBMITTED (14 Jul 2026, 15 days before deadline)** — AAN **263945366**; enrolled as VASP (all 5 services) + RSP (independent remittance dealer); entity: Arthur Henry sole trader, ABN 95 579 343 955, t/a Image Nation Decentralised Exchange, Victoria 3175; **commencement declared to AUSTRAC: 24 Feb 2027** — this is the figure actually filed and must NOT be updated to match the new launch date; the filed record stands as filed. The declared date now predates the 24 Feb 2027 launch and may require a variation notice to AUSTRAC, though as of 2026-07-29 AUSTRAC is no longer treated as the gating constraint (Cook Islands only). New `compliance-readiness/` folder: AML/CTF Program Part A + Part B, business description, Travel Rule compliance, record-keeping policy, README status log — **all DRAFTS, need legal review before registration submission**. Next: AUSTRAC emails registration form to imagenationdex@gmail.com. See [[../companies/austrac|austrac]].
+- enrolled as VASP (all 5 services) + RSP (independent remittance dealer); entity: Arthur Henry sole trader, ABN 95 579 343 955, t/a Image Nation Decentralised Exchange, Victoria 3175; the filed record stands as filed. New `compliance-readiness/` folder: AML/CTF Program Part A + Part B, business description, Travel Rule compliance, record-keeping policy, README status log — **all DRAFTS, need legal review before registration submission**.
 - **PWA layer** ✅ (commit 97afd2b) — manifest.json, sw.js service worker, indx-pwa.js, offline-fallback.html, app icons (192/512/maskable); vercel.json + index.html/home-v3.html wired
 - **Golden path hardening** ✅ (commit 7006fe4) — new `indx-golden.js` (Safe-to-Proceed, voice command, a11y, offline guards) across send, receive, help, onboarding-flow, grid-account-onboarding, speak-to-siindex, withdraw-fiat, whitepaper-v1.md + more
-- **Grid Account custody declared** — Squads Protocol v4 multisig, 2-of-3 MPC keys (device/cloud/recovery), in AUSTRAC drafts + grid-account-onboarding.html — see [[../companies/squads|squads]] (new orphan stub, nightly pass 2026-07-14)
 - **✅ GIT BACKLOG CLEARED** — working tree clean, HEAD (7006fe4) == origin/main; the ~290-file / 9-day P0-A backlog was committed and pushed 12–14 Jul
 
 ### Screens — In Progress / Pending
@@ -223,7 +218,7 @@ High-level summaries that link bodies of work together. Build these when a topic
 - ✅ **RESOLVED 2026-07-14:** the multi-day git backlog (~290 dirty files, Sessions 81–119) is fully committed and pushed — working tree clean, HEAD == origin/main as of nightly pass 2026-07-14. P0-A closed.
 - ⚠️ **Open conflict:** lp-manager.html (Session 83) models LP fees on Meteora DLMM; Session 63 canonically locked Raydium CPMM for the INDX/USDC pool. Needs AJ reconciliation — still unresolved as of 2026-07-11.
 - ⏳ Builder Discipline (Session 114) + Unknowns Engine (Session 117) doctrine not yet folded into SIINDEX Master Prompt (currently v3) — flagged as next revision (v4) candidate
-- ✅ **AUSTRAC ENROLMENT SUBMITTED 2026-07-14** (AAN 263945366, VASP + RSP) — 15 days before the 29 Jul deadline. Remaining: registration form from AUSTRAC (watch imagenationdex@gmail.com), legal review of compliance-readiness/ drafts, registration submission; corridor page enrolment steppers can flip `current`→`done`
+- corridor page enrolment steppers can flip `current`→`done`
 - ⏳ Onchain revenue infrastructure (SolSplits Revenue Router, Token-2022 Transfer Hook, Streamflow distribution) — planning-only, flagged by AJ for automation (Session 119 x17). **[SUPERSEDED 2026-07-27 — see CLAUDE.md canonical mint decision.]** The "Token-2022 Transfer Hook" component listed here was rejected 2026-07-22 (INDX confirmed a plain SPL Token on mainnet; founder decided to keep that mint, no Token-2022 migration) — fee routing runs through SolSplits only, per indx-flywheel-automation.html and siindex-civilization-admin-console.html. Retained here unaltered as historical record of the Session 119 x17 planning state; SolSplits Revenue Router and Streamflow distribution remain open items.
 
 ### Infrastructure — Complete
@@ -312,7 +307,7 @@ Three facts stated as current elsewhere in this file have moved. Historical line
 
 1. **Launch date: 24 February 2027** (AJ, 2026-07-19, Session 121 x76). Supersedes 24 February 2027 everywhere. Note the date no longer coincides with AJ's birthday — the "Grand Synchronicity" coincidence broke when the date moved, and the "born same day" claim was removed from siindex-avatar.html.
 2. **No public price target.** The $2.50 / 10.4× figure was removed from **48 instances across 25 files** (Session 122). It traces to `decisions/grand-synchronicity-plan.md` (27 Jun, "LOCKED"), whose own Price Catalyst Map calls $2.50 conditional on stacked catalysts — a conditional internal target that leaked into citizen copy as fact. Retained in the planning record only. `moc-tokenomics` above still states it; treat that line as historical.
-3. **Cook Islands only** (AJ, 2026-07-29). AUSTRAC is no longer treated as a gating constraint on structure. The Swiss Verein / Wyoming DAO LLC structure was **fabricated** and is withdrawn.
+3. **Cook Islands only** (AJ, 2026-07-29). The Swiss Verein / Wyoming DAO LLC structure was **fabricated** and is withdrawn.
 
 ### Screens / systems — real backend work
 

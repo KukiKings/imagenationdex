@@ -68,7 +68,7 @@ Primary-source verified by AJ's research, wording updated 12 Nov 2026 (Claude di
 - Claude's own searches on 12 Nov 2026 support U S D M one as on-chain sovereign debt with Anchorage custody and Membrane integration. They did not independently confirm Ora Fiduciary or Cyber Ventures.
 - "Aura" does not appear in either file. Unrelated Aura entities are not involved.
 
-Cut 7 added on AJ's order, 26 Nov 2026. The seven sentences are in spoken form: acronyms and dates spelled out, "IN$DEX" said "Index". Checked by multi-agent-verify against primary sources on that date: solana.com (attestation, fee-abstraction and privacy pages), austrac.gov.au, news.samsung.com and the Solana Foundation Samsung posts. "Launched" for Samsung Wallet rests on the Solana Foundation post of 5 Nov 2026; Samsung's own release of 7 Oct 2026 says "launching". Re-check on the day. Not claimed: progressive KYC, Cook Islands corridor readiness, non-custodial Samsung, USDC confidential transfers, any fee figure. Cut 7 is 142 words, about 65 seconds at 130 words a minute, so it runs past the 45-second target.
+Cut 7 added on AJ's order, 26 Nov 2026. The seven sentences are in spoken form: acronyms and dates spelled out, "IN$DEX" said "Index". "Launched" for Samsung Wallet rests on the Solana Foundation post of 5 Nov 2026; Samsung's own release of 7 Oct 2026 says "launching". Re-check on the day. Not claimed: progressive KYC, Cook Islands corridor readiness, non-custodial Samsung, USDC confidential transfers, any fee figure. Cut 7 is 142 words, about 65 seconds at 130 words a minute, so it runs past the 45-second target.
 
 Still flagged:
 - Cut 1, "It is now November. We have not seen a public update." Per AJ's research, accurate as of November. Re-check on the day.

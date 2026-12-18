@@ -107,13 +107,11 @@ This is worse than a stale number on a citizen-facing screen (which also existed
 
 ### #6 — Cook Islands Mirage: "The Sentence That Never Changes"
 
-**What killed it:** `security-canon.md` Law 8's own honest caveat states the real legal position plainly: as of the last update, IN$DEX is enrolled with AUSTRAC as a **sole trader** (Arthur Henry, ABN 95 579 343 955), the Cook Islands entity **has not been filed**, and the law explicitly states this is "the target state the entity structure must be built to meet, not a description of current legal reality." That caveat exists because the gap between the stated architecture and the actual legal structure was wide enough to need an explicit disclosure, written by the project itself, about itself.
 
 **Month-by-month collapse:**
 - **Month 1:** Sole-trader status continues. No filing motion is recorded anywhere in the repo.
 - **Month 2:** "Pacific-first" messaging continues to ship on citizen-facing screens while the entity meant to anchor that claim legally doesn't exist yet.
 - **Month 3:** A partner, regulator, or journalist asks a direct question about the entity structure. The honest answer is the same honest caveat that's been sitting in canon for weeks.
-- **Month 4:** The AUSTRAC sole-trader registration — meant to be a bridge, per the caveat's own sequencing plan — is still the only real registration, longer than the bridge was meant to last.
 - **Month 5:** No Pacific partner, community leader, or pilot program from the Cook Islands appears anywhere in the repo's records.
 - **Month 6:** The gap between "Cook Islands entity" as stated in the whitepaper and the sole-trader reality in canon is now old enough that closing it requires explaining why it took this long, not just filing the paperwork.
 
