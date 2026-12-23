@@ -17,7 +17,7 @@ export async function run(job) {
       "SI not AI",
       "Visitor Mode live; accounts/wallets/payments not live",
       "USD 0.24 genesis reference only",
-      "Pilot target 24 Feb 2027 — target not guarantee",
+      "Pilot date TBA — never state a launch date",
       "Cook Islands registration in progress — no invented licence",
     ],
     must_exclude: [
