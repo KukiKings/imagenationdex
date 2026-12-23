@@ -13,7 +13,7 @@
  *   get_listings           — marketplace listings with optional filters
  *   get_referral_stats     — referral performance for a citizen
  *   get_governance         — active MemeDAO governance proposals
- *   get_days_to_launch     — days remaining to L99 (24 February 2027)
+ *   get_days_to_launch     — launch date status for L99 (TBA)
  */
 
 import { Server } from '@modelcontextprotocol/sdk/server/index.js';
@@ -24,7 +24,6 @@ import { createClient } from '@supabase/supabase-js';
 // ─── Config ───────────────────────────────────────────────────────────────────
 const SUPABASE_URL = process.env.SUPABASE_URL || 'https://zljgthfzbalsunuoohcd.supabase.co';
 const SUPABASE_KEY = process.env.SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inpsamd0aGZ6YmFsc3VudW9vaGNkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDMwNjM3MjUsImV4cCI6MjA1ODYzOTcyNX0.SRSVRhNYKBRuFqMBpBaFyshFAVafxqBiPGj6N2ZwYGo';
-const L99_LAUNCH = new Date('2027-02-24T00:00:00+10:00'); // AEST
 const INDX_PRICE = 0.24;
 
 const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
@@ -39,9 +38,7 @@ function wisdomTier(score) {
 }
 
 function daysToLaunch() {
-  const now = new Date();
-  const diff = L99_LAUNCH - now;
-  return Math.max(0, Math.ceil(diff / (1000 * 60 * 60 * 24)));
+  return null; // no launch date is set
 }
 
 // ─── Tool Handlers ────────────────────────────────────────────────────────────
@@ -98,7 +95,7 @@ async function getPlatformStats() {
       supply: 100000000,
     },
     launch: {
-      l99_date: '24 February 2027',
+      l99_date: 'TBA',
       days_remaining: daysToLaunch(),
     }
   };
@@ -300,7 +297,7 @@ const TOOLS = [
   },
   {
     name: 'get_days_to_launch',
-    description: 'Get the number of days remaining until IN$DEX L99 launch on 24 February 2027.',
+    description: 'Get the IN$DEX L99 launch date status. No launch date is set, so days_remaining is null and the date is TBA.',
     inputSchema: { type: 'object', properties: {}, required: [] },
   },
 ];
@@ -327,7 +324,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
       case 'get_listings':         result = await getListings(args);              break;
       case 'get_referral_stats':   result = await getReferralStats(args);         break;
       case 'get_governance':       result = await getGovernance(args);            break;
-      case 'get_days_to_launch':   result = { days_remaining: daysToLaunch(), l99: '24 February 2027' }; break;
+      case 'get_days_to_launch':   result = { days_remaining: daysToLaunch(), l99: 'TBA' }; break;
       default: result = { error: `Unknown tool: ${name}` };
     }
   } catch (err) {
