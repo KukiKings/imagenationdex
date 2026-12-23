@@ -486,14 +486,12 @@ updatePositionCard = (function(orig){
 // AUDIT 2026-07-30: was 2.50 — a dated price target written into #syncAtTarget, whose own label reads
 // "Total in INDX (no USD forecast)". Residue of the 2026-07-29 $2.50 purge. Now the genesis reference.
 const SYNC_TARGET_PRICE = INDX_PRICE;
-const SYNC_DATE = new Date('2027-02-24T00:00:00+10:00');
 
 function updateSyncCard(amtINDX) {
   const card = document.getElementById('syncValueCard');
   if (!card) return;
   if (amtINDX <= 0) { card.style.display = 'none'; return; }
-  const daysToSync = Math.max(0, (SYNC_DATE - Date.now()) / 86400000);
-  const yieldBySync = amtINDX * APY * (daysToSync / 365);
+  const yieldBySync = amtINDX * APY; // one-year illustration: no launch date is set
   const totalINDX = amtINDX + yieldBySync;
   document.getElementById('syncAtGenesis').textContent = '$' + (amtINDX * INDX_PRICE).toFixed(2);
   document.getElementById('syncYieldEst').textContent = '+$' + (yieldBySync * INDX_PRICE).toFixed(2) + ' (~' + yieldBySync.toFixed(2) + ' INDX)';

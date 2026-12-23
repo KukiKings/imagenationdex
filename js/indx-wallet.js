@@ -15,21 +15,22 @@
   // ── INDX SPL Token config ──────────────────────────────────────
   // ⚠️ PLACEHOLDER — no real INDX mint exists yet. This is a literal string,
   // not a valid Solana pubkey, and getINDXBalance() below is written to be
-  // safe about that: before TGE_DATE it never queries this mint at all (it
+  // safe about that: while IS_POST_TGE is false it never queries this mint at all (it
   // returns the sessionStorage demo/alpha balance instead), so this
   // placeholder currently cannot produce a wrong on-chain balance. The risk
   // is entirely at TGE: once IS_POST_TGE flips true, getINDXBalance() WILL
   // start querying this address for real — if it's still this placeholder
   // string at that point, the RPC call fails and getINDXBalance() silently
   // returns 0 for every citizen (see the catch block below). MUST be
-  // replaced with the real deployed mint address before 2027-02-24, not
+  // replaced with the real deployed mint address before launch, not
   // after — confirmed and flagged 2026-11 (god mode Nov 30 build plan,
   // Priority 1; see BUILD_LOG.md).
   const INDX_MINT_ADDRESS  = 'INDXmintAddressPlaceholderReplaceAtTGE';
   const SOLANA_RPC_DEVNET  = 'https://api.devnet.solana.com';
   const SOLANA_RPC_MAINNET = 'https://api.mainnet-beta.solana.com';
-  const TGE_DATE           = new Date('2027-02-24T00:00:00+11:00');
-  const IS_POST_TGE        = Date.now() >= TGE_DATE.getTime();
+  // Off until launch is confirmed. No launch date is set (founder ruling, 24 December 2026).
+  // Turn on by hand only after the real mint address above is in place.
+  const IS_POST_TGE        = false;
   const RPC_ENDPOINT       = IS_POST_TGE ? SOLANA_RPC_MAINNET : SOLANA_RPC_DEVNET;
 
   // ── State ──────────────────────────────────────────────────────

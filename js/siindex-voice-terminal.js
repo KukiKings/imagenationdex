@@ -66,7 +66,7 @@ const KB = [
 
   // LAUNCH DATE
   { q: /launch date|l 99|when.*launch|go live/i,
-    a: () => `The controlled public-pilot target is 24 February 2027. January 2027 is reserved for an optional soft or private pilot only. That date is a readiness target, not a promise that every roadmap feature will be live.` },
+    a: () => `No launch or public pilot date has been set. Public launch will be announced on completion of Cook Islands registration.` },
 
   // COMPLIANCE SCREENS
   { q: /compliance.*screen|12 issues|compliance.*done/i,
