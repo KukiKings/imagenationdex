@@ -14,7 +14,7 @@ Every package must pass this checklist before status can become `needs-aj`.
 
 - [ ] $0.24 = founder-selected genesis / launch **reference only** — not a live market price
 - [ ] 98/2 = permanent doctrine — not live smart-contract enforcement until verified deployed code
-- [ ] Public pilot target 24 February 2027 = **target**, not guarantee of every feature
+- [ ] No launch date has been set — never state one; not a guarantee of every feature
 - [ ] Live vs not-live matches current public surface (no false “payments live”)
 - [ ] Findex (if used): **Global Findex 2025**, **1.3 billion** without account — do not mix 2021 1.4bn as current figure
 

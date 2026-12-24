@@ -10,7 +10,7 @@ export async function run(job) {
     "siindex/AGENTS.md",
     "public live-status: Visitor Mode typed+spoken live; accounts/wallets/payments not live",
     "genesis USD 0.24 reference only",
-    "pilot date TBA — never state a launch date",
+    "launch date TBA — no date has been set",
   ];
 
   return {

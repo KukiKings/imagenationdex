@@ -16,15 +16,15 @@
     pqsi: 'Physical Quantum Synthetic Intelligence',
     brand: 'IN$DEX',
     legal_registrant_when_complete: 'INDEX LIMITED',
-    legal_short: 'Image Nation DEX',
-    legal_descriptive: 'Image Nation Decentralised Exchange',
+    legal_short: 'Image Nation Digital Experience',
+    legal_descriptive: 'Image Nation Digital Experience',
     registration_status: 'in_progress',
     founder: 'AJ Henry',
     role: 'CEO and COO under staged founder-controlled authority',
     programme_status: 'Pre-launch',
     genesis_reference_usd: '0.24',
     genesis_note: 'Founder-selected launch and genesis reference only — not a live market price.',
-    public_launch: 'Public launch will be announced on completion of Cook Islands registration',
+    public_launch: 'No launch date has been set. Public launch requires a Cook Islands Financial Supervisory Commission licence, which is not yet held.',
     cook_islands_interview_target: '2026-12-06',
     doctrine_98_2: 'Permanent doctrine — not a live smart-contract claim until verified deployed code.',
     pronunciation: 'Sinn-dex',
@@ -66,11 +66,11 @@
       'not a random library voice when the locked identity is set. I do not claim a specific ElevenLabs product name in public answers.',
 
     legal_name_answer:
-      'INDEX LIMITED. Cook Islands registration is still processing. No certificate. .INDX is reserved, not issued. Pay is not live. Launch date TBA. ' +
+      'INDEX LIMITED (registration C11141) was incorporated in the Cook Islands on 14 December 2026. .INDEX is reserved, not issued. Pay is not live. Launch date TBA. ' +
       'IN$DEX is the brand. Sinn-dex is the spoken name.',
 
     registration_status_answer:
-      'INDEX LIMITED. Cook Islands registration is still processing. No certificate. .INDX is reserved, not issued. Pay is not live. Launch date TBA. ' +
+      'INDEX LIMITED (registration C11141) was incorporated in the Cook Islands on 14 December 2026. .INDEX is reserved, not issued. Pay is not live. Launch date TBA. ' +
       'I will not claim a completed registration, a certificate number, or a government licence until that is verified and AJ confirms it may be stated publicly.',
 
     offer_cook_islands_answer:
@@ -298,12 +298,12 @@
         if (/licence|license|approved|authoris|authoriz/.test(q)) {
           return (
             'IN$DEX does not claim a Cook Islands government licence or approval here. ' +
-            'INDEX LIMITED. Cook Islands registration is still processing. No certificate. .INDX is reserved, not issued. Pay is not live. Launch date TBA. Any formal authorisation requires proper process and AJ confirmation. ' +
+            'INDEX LIMITED (registration C11141) was incorporated in the Cook Islands on 14 December 2026. .INDEX is reserved, not issued. Pay is not live. Launch date TBA. Any formal authorisation requires proper process and AJ confirmation. ' +
             'I will speak honestly about status — not invent approvals.'
           );
         }
         return (
-          'INDEX LIMITED. Cook Islands registration is still processing. No certificate. .INDX is reserved, not issued. Pay is not live. Launch date TBA. IN$DEX is establishing its legal home in the Cook Islands. The founder is a New Zealand and Cook Islands citizen. ' +
+          'INDEX LIMITED (registration C11141) was incorporated in the Cook Islands on 14 December 2026. .INDEX is reserved, not issued. Pay is not live. Launch date TBA. IN$DEX is establishing its legal home in the Cook Islands. The founder is a New Zealand and Cook Islands citizen. ' +
           'I can explain IN$DEX and our pre-launch status honestly. I do not claim government licences or approvals that do not exist. ' +
           'If you need the formal company name for registration context, ask me the company name and I will give it.'
         );
@@ -327,7 +327,7 @@
       ) {
         this._lastFactId = 'public_pilot_target';
         return (
-          'No launch date has been set. Public launch will be announced on completion of Cook Islands registration. ' +
+          'No launch date has been set. No launch date has been set. Public launch requires a Cook Islands Financial Supervisory Commission licence, which is not yet held. ' +
           'Right now the public website and SIINDEX Visitor Mode work for information. ' +
           'Accounts, wallets, payments and token distribution are not live yet. ' +
           'Cook Islands engagement strengthens after the founder\'s December 2026 travel window.'
@@ -351,7 +351,7 @@
         this._lastFactId = 'roadmap';
         return (
           'Roadmap markers for IN$DEX: October testing and reliability work; Cook Islands engagement from the founder\'s December 2026 travel window; ' +
-          'public launch will be announced on completion of Cook Islands registration. Always check Live versus Planned on the site.'
+          'No launch date has been set. Public launch requires a Cook Islands Financial Supervisory Commission licence, which is not yet held. Targets are not guarantees of every feature. Always check Live versus Planned on the site.'
         );
       }
 

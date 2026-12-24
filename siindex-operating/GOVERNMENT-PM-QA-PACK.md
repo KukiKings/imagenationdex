@@ -22,7 +22,7 @@
 
 ### Q1 — What is IN$DEX?
 
-**A:** IN$DEX is building phone-first sovereign digital identity and everyday tools, beginning in the Pacific. It started from a practical Cook Islands gap: ordinary people blocked when cash and simple digital tools do not meet. Public pilot target: **24 February 2027**.
+**A:** IN$DEX is building phone-first sovereign digital identity and everyday tools, beginning in the Pacific. It started from a practical Cook Islands gap: ordinary people blocked when cash and simple digital tools do not meet. No launch date has been set. Public launch will be announced on completion of Cook Islands registration.
 
 ### Q2 — Who is SIINDEX?
 

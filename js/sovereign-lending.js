@@ -482,28 +482,6 @@ updatePositionCard = (function(orig){
   };
 })(updatePositionCard);
 
-// ── GOD MODE — GRAND SYNCHRONICITY VALUE CARD ──
-// AUDIT 2026-07-30: was 2.50 — a dated price target written into #syncAtTarget, whose own label reads
-// "Total in INDX (no USD forecast)". Residue of the 2026-07-29 $2.50 purge. Now the genesis reference.
-const SYNC_TARGET_PRICE = INDX_PRICE;
-
-function updateSyncCard(amtINDX) {
-  const card = document.getElementById('syncValueCard');
-  if (!card) return;
-  if (amtINDX <= 0) { card.style.display = 'none'; return; }
-  const yieldBySync = amtINDX * APY; // one-year illustration: no launch date is set
-  const totalINDX = amtINDX + yieldBySync;
-  document.getElementById('syncAtGenesis').textContent = '$' + (amtINDX * INDX_PRICE).toFixed(2);
-  document.getElementById('syncYieldEst').textContent = '+$' + (yieldBySync * INDX_PRICE).toFixed(2) + ' (~' + yieldBySync.toFixed(2) + ' INDX)';
-  document.getElementById('syncAtTarget').textContent = '$' + (totalINDX * SYNC_TARGET_PRICE).toFixed(2);
-  card.style.display = 'block';
-}
-
-// GOD MODE PATCH — deposit input → sync card
-document.getElementById('depositInput').addEventListener('input', function() {
-  updateSyncCard(parseFloat(this.value) || 0);
-});
-
 // Corrected 2026-07-25: this entire feed was fabricated — a canned list of fake deposits,
 // withdrawals, and yield events ("Yield paid to 1,247 citizens", "1,200 INDX deposited") randomly
 // selected and injected every 8-14 seconds with fake "Xs/Xm ago" timestamps, directly contradicting

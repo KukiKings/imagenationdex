@@ -660,8 +660,6 @@
      GOD MODE ROUND 2 JS — staking.html
   ═══════════════════════════════════════════════════════ */
 
-  // Countdown removed: no launch date is set.
-
   // Feature 2: Rewards cumulative sparkline — built from real transaction history
   function drawRewardsSparkline() {
     const canvas = document.getElementById('rewardsSparkline');
@@ -766,7 +764,7 @@
   function shareStakingPosition() {
     var totalEl = document.getElementById('ssTotalStaked');
     var total = totalEl ? totalEl.textContent : '0';
-    var text = '🔒 I’ve staked ' + total + ' INDX in IN$DEX earning Sovereign Yield\n🔗 indx.app/stake\n\n#INDX #SovereignYield #Web3';
+    var text = '🔒 I’ve staked ' + total + ' INDX in IN$DEX earning Sovereign Yield\n🔗 imagenationdex.com/stake\n\n#INDX #SovereignYield #Web3';
     if (navigator.share) {
       navigator.share({ title: 'My IN$DEX Stake', text: text }).catch(function() {});
     } else {

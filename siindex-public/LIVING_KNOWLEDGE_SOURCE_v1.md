@@ -113,7 +113,7 @@ We are in **pre-launch**. Some parts of **IN$DEX** work today. Some are in testi
 |--------|----------------|
 | **$0.24** | Genesis / launch reference only — not a live market price |
 | **98/2** | Permanent doctrine: citizens 98%, Civilisation Fund 2% — not a live smart-contract claim until verified deployed code |
-| **Public pilot target** | 24 February 2027 — target, not a guarantee every feature ships that day |
+| **Public launch** | Launch date TBA — Public launch will be announced on completion of Cook Islands registration. Not a guarantee every feature ships on the same day |
 
 ---
 

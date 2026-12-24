@@ -43,7 +43,7 @@ Phone + email bind to that name. Family send and buy/sell use the same row when 
 ## Sequence (do not scramble)
 1. OS live now (this desk).
 2. Pilot to Cook Islands government and regulators after 6 December 2026 — show the OS and Interview/Gov Q&A.
-3. Then launch. Public pilot target 24 February 2027.
+3. Then launch. No launch date has been set.
 4. SIINDEX runs the platform on-chain. Sub-agents: citizen sites, business help, education.
 5. 2028+ roadmap (P2P/RWA depth) after launch, not instead of the OS.
 

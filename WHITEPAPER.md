@@ -91,36 +91,11 @@ level calculation, not an on-chain, trustlessly-enforced rule.
 98/2 split, treat it as IN$DEX's stated economic policy and design intent — real, and
 meant permanently — rather than as a live, cryptographically-guaranteed mechanism.
 
-## 4. INDX tokenomics (planned — mint not yet deployed)
+## 4. INDX tokenomics (token minted — not distributed)
 
-IN$DEX's planned native asset is **INDX**, intended to be an SPL token on Solana used
-for payments, governance, staking, rewards, and Wisdom Score-linked rank progression.
-**No INDX mint exists on any Solana cluster today.** The concrete evidence for this,
-directly in the codebase:
+INDX is minted on Solana as a standard SPL Token. Mint address: 9p9VMkgTEVdAeohk1zEuepvwBYUkzjnovMwwazyxsSEZ. Supply: 100,000,000. Mint authority: revoked. Distribution and trading are not live, and no launch date has been set.
 
-- `js/indx-wallet.js`, line 28:
-  ```js
-  const INDX_MINT_ADDRESS  = 'INDXmintAddressPlaceholderReplaceAtTGE';
-  ```
-  This is a literal placeholder string, not a valid Solana public key. The
-  surrounding comment in that file spells out the failure mode: the wallet adapter's
-  `getINDXBalance()` is written to be safe about this pre-launch — before the
-  token-generation event (`TGE_DATE`, currently set to `2027-02-24`) it never queries
-  this address at all, returning a `sessionStorage` demo/alpha balance instead. Once
-  the code's own `IS_POST_TGE` flag flips true, `getINDXBalance()` *will* start
-  querying this placeholder address for real, which will silently return a balance
-  of `0` for every citizen if a real mint address has not been substituted in by
-  then.
-- Everywhere else in the app that shows INDX balances, staking, lending, or AMM/LP
-  activity, per `BUILD_LOG.md`'s baseline: these are **Postgres-ledger simulations**,
-  not on-chain Solana program calls. Any price shown for INDX in this codebase (e.g.
-  a static reference constant in `js/indx-db.js`) is an internal, illustrative
-  figure, not evidence of a live market — there is no live sale of INDX today, and no
-  citizen can buy, receive, or hold a real on-chain INDX token yet.
+- `js/indx-wallet.js` holds the real mint address. Its `getINDXBalance()` is safe pre-launch: while `IS_POST_TGE` (a manual boolean, currently `false`) is false it never queries the mint and returns a `sessionStorage` demo/alpha balance instead. The adapter's RPC endpoint still resolves to devnet (open item L8 in `docs/launch-status-registry.md`) and must be fixed before the flag is set.
+- Everywhere else in the app that shows INDX balances, staking, lending, or AMM/LP activity, per `BUILD_LOG.md`'s baseline: these are **Postgres-ledger simulations**, not on-chain Solana program calls. Any price shown for INDX in this codebase (e.g. a static reference constant in `js/indx-db.js`) is an internal, illustrative figure, not evidence of a live market. There is no live sale of INDX today, and no citizen can buy, receive, or hold INDX yet.
 
-**All of the following are (planned, not yet deployed):** the INDX SPL token mint
-itself, minting an initial supply to a treasury address, any real on-chain
-staking/lending/AMM/LP program, and any Metaplex-based NFT receipt tied to INDX or to
-citizen identity. See `DEPLOYMENT.md`'s "NOT YET DEPLOYED" section for the concrete
-steps that remain before any of this can go live, including the exact line in
-`js/indx-wallet.js` that must change first.
+**All of the following are planned, not yet deployed:** any distribution of the minted supply, any real on-chain staking/lending/AMM/LP program, and any Metaplex-based NFT receipt tied to INDX or to citizen identity. See `DEPLOYMENT.md`'s "NOT YET DEPLOYED" section for the remaining steps.

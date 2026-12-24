@@ -22,11 +22,11 @@ Each check gets one verdict: **clear**, **blocked**, **requires action** or **ca
 4. **Confidential transfers.** If the path uses Token-2022 confidential transfers, the compliance implication according to a primary source. The skill reports this only and never enables it.
 5. **Reuse.** Whether an attestation valid for SIINDEX citizen status may be referenced for transfer limits. Report the linkage status only.
 6. **Gaps.** Every item that cannot be confirmed, listed plainly.
-7. **Pacific and Cook Islands notes.** If the corridor involves the Cook Islands, Australia or New Zealand, flag it and give the specific notes the primary sources support.
+7. **Pacific and Cook Islands notes.** If the corridor involves the Cook Islands or New Zealand, flag it and give the specific notes the primary sources support.
 
 ## Primary sources
 
-Official sanctions lists published by the governments and bodies concerned (for example the US Treasury OFAC list, the Australian DFAT Consolidated List, and the UN Security Council consolidated list), Travel Rule guidance and legislation from the relevant regulators, and the published rules of the attestation scheme. Match against the official list itself.
+Official sanctions lists published by the governments and bodies concerned (for example the US Treasury OFAC list and the UN Security Council consolidated list), Travel Rule guidance and legislation from the relevant regulators, and the published rules of the attestation scheme. Match against the official list itself.
 
 ## Rules
 

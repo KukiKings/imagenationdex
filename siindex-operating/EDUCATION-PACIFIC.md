@@ -60,6 +60,6 @@ AJ: build the education system across **all** of these:
 5. Trades qualifications pathways  
 6. Course packaging + rewards + domain credential badges  
 
-October: test what is built; December: show honest Live/Testing labels; February pilot target remains **24 Feb 2027**.
+October: test what is built; December: show honest Live/Testing labels; no launch date has been set (launch date TBA).
 
 *SIINDEX runs · AJ authorizes · education is the expanse, not one course*

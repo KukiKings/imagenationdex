@@ -79,6 +79,8 @@ Age 22–40, full-stack developer. Motivated by 98% creator share and zero-frict
 
 ## 5. Revenue Model & Token Economics
 
+Updated 2026-12-09: token minted, supply 100,000,000, mint address 9p9VMkgTEVdAeohk1zEuepvwBYUkzjnovMwwazyxsSEZ. Mint authority: revoked. Distribution not live.
+
 ### 5.1 Civilization Fee (2% on all P2P transfers)
 - Marketplace component sales (seller receives 98%)
 - Direct peer-to-peer INDX transfers (commercial)

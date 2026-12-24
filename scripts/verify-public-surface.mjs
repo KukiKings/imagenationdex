@@ -59,7 +59,7 @@ for (const name of mustBlock) {
 
 const publicFiles = ["public-home.html", "privacy-policy.html", "terms-of-service.html", "planned.html"];
 for (const file of publicFiles) {
-  forbidText(file, /Sighn-dex|24 January 2027|24 Jan 2027|\$2\.50|22\.4% APY|spots remaining|registration has not yet been filed/i, "retired or unsupported public claim remains");
+  forbidText(file, /Sighn-dex|24 February 2027|24 Feb 2027|February 2027|Feb 2027|24 January 2027|24 Jan 2027|\$2\.50|22\.4% APY|spots remaining|registration has not yet been filed/i, "retired or unsupported public claim remains");
 }
 
 requireText("public-home.html", /Launch date TBA/, "approved launch-status wording is missing");
@@ -76,8 +76,8 @@ for (const file of ["images/siindex-public-portrait.webp", "images/siindex-publi
   else if (fs.statSync(file).size > 300_000) failures.push(`${file}: optimized public asset exceeds 300 KB`);
 }
 
-forbidText("supabase/functions/siindex-website-runtime/index.ts", /Sighn-dex|24 January 2027|focused public pilot|registration has not yet been filed/i, "runtime Canon is stale");
-requireText("supabase/functions/siindex-website-runtime/index.ts", /Public launch will be announced on completion of Cook Islands registration/, "runtime launch-status wording is missing");
+forbidText("supabase/functions/siindex-website-runtime/index.ts", /Sighn-dex|24 February 2027|24 Feb 2027|February 2027|24 January 2027|January 2027|focused public pilot|registration has not yet been filed/i, "runtime Canon is stale");
+requireText("supabase/functions/siindex-website-runtime/index.ts", /announced on completion of Cook Islands registration/, "runtime launch-status wording (no launch date set) is missing");
 requireText("supabase/functions/siindex-website-runtime/index.ts", /No face scan is required at Tier 0/, "runtime Tier 0 rule is missing");
 requireText("supabase/functions/siindex-website-runtime/index.ts", /Website Visitor Mode has no phone-call channel/, "runtime phone-call prohibition is missing");
 requireText("supabase/functions/siindex-website-runtime/index.ts", /registration is in progress/i, "runtime founder-locked registration wording is missing");

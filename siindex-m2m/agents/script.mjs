@@ -13,7 +13,7 @@ export async function run(job) {
     "Right now, Visitor Mode is live: you can type or speak, use Interview, Present, and FAQ.",
     "Accounts, wallets, payments, and remittance are not live. We do not invent products.",
     "Genesis reference is USD 0.24 only — not a live market price.",
-    "The public pilot date is to be announced.",
+    "Launch date TBA — no date has been set.",
     "Company registration is in progress in the Cook Islands. No licence number is claimed until issued.",
     "Ask me anything about what is live today. I stay honest.",
   ].join(" ");

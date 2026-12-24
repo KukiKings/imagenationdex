@@ -144,23 +144,9 @@ others are treated as required.
 None of the following exists on Solana devnet or mainnet today. This is the concrete
 list of what's still required, per `BUILD_LOG.md` and direct code inspection:
 
-1. **Deploy an SPL token mint for INDX.** No mint has been created on any Solana
-   cluster. This is the single largest missing piece — everything else in this
-   section depends on it existing first.
-2. **Mint the initial supply to a treasury address.** No treasury mint transaction
-   has occurred; there is no treasury wallet address referenced anywhere in this
-   codebase as a deployed, funded account.
-3. **Replace the placeholder mint address in the wallet adapter.** The exact line
-   that must change: `js/indx-wallet.js`, line 28:
-   ```js
-   const INDX_MINT_ADDRESS  = 'INDXmintAddressPlaceholderReplaceAtTGE';
-   ```
-   must become the real, deployed SPL mint's public key. The surrounding code
-   comment in that file already documents the failure mode if this is missed: once
-   the file's own `IS_POST_TGE` check (keyed on `TGE_DATE = '2027-02-24T00:00:00+11:00'`)
-   flips to `true`, `getINDXBalance()` starts querying this address for real — if
-   it's still the placeholder string at that point, the RPC call fails and every
-   citizen's on-chain balance silently reads `0`.
+1. **INDX mint: done.** The INDX token is minted on Solana. Mint address: 9p9VMkgTEVdAeohk1zEuepvwBYUkzjnovMwwazyxsSEZ. Standard SPL Token program, supply 100,000,000, 6 decimals, mint and freeze authority revoked (confirmed by a mainnet RPC read). Distribution and trading are not live.
+2. **Treasury holding and distribution.** Where the 100,000,000 supply is held, and how any distribution would happen, is not documented in this codebase. I don't know.
+3. **Wallet adapter.** `js/indx-wallet.js` holds the real mint address. `IS_POST_TGE` is a manual boolean and is `false`; no launch date is set. The adapter's RPC endpoint still resolves to devnet (open item L8 in `docs/launch-status-registry.md`); fix it before the flag is ever set.
 4. **Build the on-chain program(s) for anything currently simulated in Postgres.**
    Lending, AMM/LP, and staking are all database-only simulations today — no Solana
    program calls exist for any of them per `BUILD_LOG.md`'s baseline. Bringing any of

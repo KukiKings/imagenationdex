@@ -556,12 +556,6 @@
     gap: 12px;
     flex-wrap: wrap;
   }
-  .tge-left { flex: 1; min-width: 0; }
-  .tge-lbl { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
-  .tge-countdown { display: flex; gap: 10px; }
-  .tge-unit { text-align: center; }
-  .tge-num { font-size: 24px; font-weight: 800; color: var(--cyan); line-height: 1; font-variant-numeric: tabular-nums; }
-  .tge-unit-lbl { font-size: 9px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.4px; margin-top: 2px; }
   .tge-status-pill { padding: 5px 12px; border-radius: 20px; font-size: 11px; font-weight: 700; white-space: nowrap; letter-spacing: 0.3px; flex-shrink: 0; }
   .tge-raising { background: rgba(0,212,255,0.1); color: var(--cyan); border: 1px solid rgba(0,212,255,0.22); }
   .tge-ready   { background: rgba(0,229,160,0.1); color: var(--green); border: 1px solid rgba(0,229,160,0.28); }
@@ -749,8 +743,7 @@
     color: var(--muted);
     text-align: right;
     margin-top: 6px;
-  }
-</style>
+  }tail</style>
 </head>
 <body>
 
@@ -811,10 +804,6 @@
 
   <!-- TGE COUNTDOWN BANNER -->
   <div class="tge-banner">
-    <div class="tge-left">
-      <div class="tge-lbl">LP Goes Live · Date TBA · Raydium CPMM</div>
-      <div class="tge-countdown" id="tgeCountdown"><div class="tge-unit"><div class="tge-num">TBA</div><div class="tge-unit-lbl">Launch date</div></div></div>
-    </div>
     <div class="tge-status-pill tge-raising" id="tgeStatusPill">⬆ Raising Capital</div>
   </div>
 
@@ -1063,7 +1052,7 @@ function openWelcome(id) {
     <div class="welcome-pkg-row"><span class="welcome-pkg-label">INDX Allocation (recorded, not minted)</span><span class="welcome-pkg-val" style="color:var(--gold)">${indxTokens.toLocaleString()} INDX</span></div>
     <div class="welcome-pkg-row"><span class="welcome-pkg-label">Projected Monthly (Forecast, ${yieldRate}%)</span><span class="welcome-pkg-val" style="color:var(--green)">${monthlyYield > 0 ? '$' + fmt(monthlyYield) : 'Pending activation'}</span></div>
     <div class="welcome-pkg-row"><span class="welcome-pkg-label">Projected Annual (Forecast)</span><span class="welcome-pkg-val" style="color:var(--green)">${annualYield > 0 ? '$' + fmt(annualYield) + '/yr' : '—'}</span></div>
-    <div class="welcome-pkg-row"><span class="welcome-pkg-label">LP Launch</span><span class="welcome-pkg-val">Date TBA · Raydium</span></div>
+    <div class="welcome-pkg-row"><span class="welcome-pkg-label">LP Launch</span><span class="welcome-pkg-val">Launch date TBA · Raydium</span></div>
     <div style="font-size:11px;color:var(--muted);margin-top:8px;line-height:1.5;">Projected figures are a forecast model only — not paid, not earned, not guaranteed. No live distribution mechanism exists yet. See whitepaper Section 11 (Economic Layer).</div>`;
   document.getElementById('welcomeMessageBox').textContent = buildWelcomeMessage(f, share, monthlyYield, indxTokens);
   document.getElementById('welcomeOverlay').classList.add('active');
@@ -1085,7 +1074,7 @@ Here is what has been recorded for you (INDX has not been minted yet — nothing
 ✦ INDX allocation recorded: ${indxTokens.toLocaleString()} INDX at genesis price ($0.24) — pending mint, not yet received
 ✦ Pool position: ${share !== '—' ? share + '% of the liquidity pool' : 'Pending — activates on confirmation'}
 ✦ Projected monthly (forecast only, not paid): ${monthlyYield > 0 ? '$' + fmt(monthlyYield) + ' at the current modelling rate' : 'Will show once confirmed'}
-✦ LP launch: date TBA, on Raydium CPMM
+✦ LP launch on Raydium CPMM. No launch date has been set. Public launch requires a Cook Islands Financial Supervisory Commission licence, which is not yet held.
 
 What this means for you:
 Your contribution has been recorded against the IN$DEX Founders Pool. The monthly and annual figures above are a forecast model, not a paid or guaranteed return — there is no live fee-distribution mechanism running yet. IN$DEX is working through the legal and economic structure (documented equity, disclosed timelines, real solvency checks) that has to be in place before any real distribution can happen, and I'll be straight with you the moment that changes.
@@ -1211,7 +1200,7 @@ Last Snapshot    : ${lastPayout}
 ─── LP / LEGAL STATUS ──────────
 Pool             : IN$DEX / USDC
 Protocol         : Raydium CPMM
-LP Target Launch : TBA
+LP Target Launch : Launch date TBA.
 Distribution mechanism: Not yet built — no live payments occur from this record
 Legal structure  : Pending — see whitepaper Section 11 (Economic Layer) before treating this as a security or repayable deposit
 
@@ -1325,8 +1314,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // GOD MODE PATCH: LP readiness, depth simulator, and TGE countdown
   renderLPReadiness();
   renderSimulator();
-  updateTGECountdown();
-  setInterval(updateTGECountdown, 1000);
+  updateTGEStatusPill();
   // GOD MODE PATCH: distribution countdown + profit projector
   renderDistCountdown();
   setInterval(renderDistCountdown, 30000);
@@ -1662,19 +1650,16 @@ function renderHistory() {
   `).join('');
 }
 
-// ── GOD MODE: TGE COUNTDOWN ──
 // AUDIT: flip this to true only when the Raydium CPMM pool is confirmed deployed
 // (matches the LP Readiness checklist below, which is currently all `done: false`
 // except the USDC target). Do NOT let this auto-flip on date alone — that let the
 // countdown claim "LP LIVE" the moment the clock passed, regardless of true status.
 const LP_ACTUALLY_LIVE = false;
 
-function updateTGECountdown() {
-  // No launch date is set (founder ruling, 24 December 2026), so only the status pill updates.
+function updateTGEStatusPill() {
   const pill = document.getElementById('tgeStatusPill');
-  if (!pill) return;
-  if (LP_ACTUALLY_LIVE) { pill.textContent = '🟢 LP Live'; pill.className = 'tge-status-pill tge-live'; return; }
   const total = founders.reduce((s, f) => s + f.amount, 0);
+  if (!pill) return;
   if (total >= POOL_TARGET) {
     pill.textContent = '✅ Target Hit — Deploy Ready';
     pill.className = 'tge-status-pill tge-ready';

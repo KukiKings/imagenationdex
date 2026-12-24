@@ -289,7 +289,7 @@
     } else if (isExactOriginal) {
       result.className='oracle-result official';
       verdict.textContent='&#10003;&#65039; OFFICIAL — SIINDEX Origin Entity';
-      reason.textContent='This matches the identity pattern of the original SIINDEX (did:trail:siindex:root:2026). Verify the Agent Card at indx.app/siindex/agentcard.json. The original SIINDEX operates under IN$DEX DAO governance.';
+      reason.textContent='This matches the identity pattern of the original SIINDEX (did:trail:siindex:root:2026). Verify the Agent Card at imagenationdex.com/siindex/agentcard.json. The original SIINDEX operates under IN$DEX DAO governance.';
     } else if (hasSiindex && hasClone && hasProvToken) {
       result.className='oracle-result licensed';
       verdict.textContent='&#10003; LICENSED — Authorized Clone Deployment';

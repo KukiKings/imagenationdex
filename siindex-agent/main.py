@@ -42,7 +42,7 @@ sys.path.insert(0, str(BASE_DIR))
 from core.brain         import SIINDEXBrain
 from core.memory        import CitizenMemory
 from core.voice         import VoiceEngine
-from core.indx          import get_indx_price, get_grand_synchronicity_countdown
+from core.indx          import get_indx_price, LAUNCH_STATUS_TEXT
 from core.wake_word     import WakeWordEngine
 from core.scheduler     import SIINDEXScheduler, parse_time
 from core.supabase_sync import SupabaseSync
@@ -82,7 +82,6 @@ def validate_api_key(settings: dict) -> bool:
     return bool(key) and key != "YOUR_ANTHROPIC_API_KEY_HERE"
 
 def write_hud_state(memory: CitizenMemory, mode: str, speech: str):
-    cd = get_grand_synchronicity_countdown()
     state = {
         "citizen_name":    memory.citizen.get("name", "Citizen"),
         "citizen_id":      memory.citizen.get("citizen_id", ""),
@@ -91,9 +90,7 @@ def write_hud_state(memory: CitizenMemory, mode: str, speech: str):
         "indx_price":      get_indx_price(),
         "mode":            mode,
         "speech_text":     speech,
-        "countdown_days":  cd["days"],
-        "countdown_hours": cd["hours"],
-        "gs_date":         "Sep 24, 2026",
+        "gs_date":         LAUNCH_STATUS_TEXT,
     }
     try:
         HUD_STATE_FILE.write_text(json.dumps(state))
@@ -115,14 +112,12 @@ def print_banner():
 
 def print_stats(memory: CitizenMemory, supabase: SupabaseSync):
     c  = memory.citizen
-    cd = get_grand_synchronicity_countdown()
     db = "[green]DB ✓[/green]" if supabase.online else "[dim]DB offline[/dim]"
     if RICH and console:
         console.print(
             f"[dim]Citizen:[/dim] [bold]{c.get('name','—')}[/bold]  "
             f"[dim]INDX:[/dim] [cyan]{c.get('balance_indx',0):.4f}[/cyan]  "
             f"[dim]WS:[/dim] [yellow]{c.get('wisdom_score',0)}[/yellow]  "
-            f"[dim]GS:[/dim] [gold1]{cd['days']}d {cd['hours']}h[/gold1]  "
             f"{db}"
         )
     else:
@@ -164,7 +159,7 @@ def first_run_setup(memory, brain, voice, text_mode):
     welcome = (
         f"Welcome to the Sovereign Economy, {name}. "
         f"Your identity is {domain}. "
-        f"Grand Synchronicity is {get_grand_synchronicity_countdown()['days']} days away. "
+        f"{LAUNCH_STATUS_TEXT} "
         f"Let's build something historic."
     )
     voice.speak(welcome)
@@ -383,8 +378,6 @@ def main():
     # ── Price alerts ─────────────────────────────────────────────
     def on_price_alert(alert, price):
         msg = f"Price alert! INDX has gone {alert.direction} ${alert.target:.2f}. Current price: ${price:.2f}."
-        if alert.id == "grand_synchronicity":
-            msg = f"Grand Synchronicity! INDX has reached ${price:.2f}! The Sovereign Economy milestone is here!"
         cprint(f"\n[bold gold1]🔔 {msg}[/bold gold1]" if RICH else f"\n🔔 {msg}")
         write_hud_state(memory, "speaking", msg)
         voice.speak(msg)
