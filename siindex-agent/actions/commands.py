@@ -11,7 +11,7 @@ from typing import Optional
 from duckduckgo_search import DDGS
 
 from core.indx   import (
-    get_indx_price, get_grand_synchronicity_countdown,
+    get_indx_price, LAUNCH_STATUS_TEXT,
     indx_to_usd, morning_briefing_text
 )
 from core.memory import CitizenMemory
@@ -72,13 +72,9 @@ class CommandHandler:
         return f"Your Wisdom Score is {ws} WS.{rank_str}{ms_str}"
 
     def show_countdown(self) -> str:
-        cd = get_grand_synchronicity_countdown()
-        if cd["passed"]:
-            return "Grand Synchronicity has arrived. The Sovereign Economy is live."
         return (
-            f"Grand Synchronicity is {cd['days']} days, {cd['hours']} hours away. "
-            f"Genesis planning reference: $0.24. No price target is published. "
-            f"The clock is running."
+            f"{LAUNCH_STATUS_TEXT} "
+            f"Genesis planning reference: $0.24. No price target is published."
         )
 
     def web_search(self, query: str) -> str:

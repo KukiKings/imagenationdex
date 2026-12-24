@@ -66,7 +66,7 @@ const KB = [
 
   // LAUNCH DATE
   { q: /launch date|l 99|when.*launch|go live/i,
-    a: () => `No launch or public pilot date has been set. Public launch will be announced on completion of Cook Islands registration.` },
+    a: () => `No launch date has been set. Public launch requires a Cook Islands Financial Supervisory Commission licence, which is not yet held. Launch timing is not a promise that every roadmap feature will be live.` },
 
   // COMPLIANCE SCREENS
   { q: /compliance.*screen|12 issues|compliance.*done/i,

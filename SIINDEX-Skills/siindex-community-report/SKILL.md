@@ -203,10 +203,9 @@ PLATFORM MILESTONES
   [✅ / ⬜] First Sovereign Elder      — [date hit or "not yet"]
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-DAYS TO L99
+LAUNCH STATUS
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  Launch target: 24 February 2027
-  Days remaining: [N]
+  Launch date: TBA (none set)
   Build status: [summary from Appendix B]
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -264,18 +263,9 @@ When a milestone is crossed for the first time, include it in ALERTS with: "🎉
 
 ---
 
-## Days to L99 Calculator
+## Launch status
 
-Always include days remaining to L99 in the weekly report.
-
-```javascript
-const L99 = new Date('2027-02-24T10:00:00+10:00'); // 24 Feb 2027 AEST
-const now = new Date();
-const daysRemaining = Math.ceil((L99 - now) / (1000 * 60 * 60 * 24));
-```
-
-If `daysRemaining <= 30`: flag as URGENT — "AJ, we are [N] days from launch. All pending items must be resolved."
-If `daysRemaining <= 7`: flag as CRITICAL — full T3 alert.
+No launch date has been set. Do not calculate or report days remaining. Report: "Launch date TBA — public launch will be announced on completion of Cook Islands registration."
 
 ---
 
@@ -284,13 +274,12 @@ If `daysRemaining <= 7`: flag as CRITICAL — full T3 alert.
 List ALERTS in this order (highest priority first):
 
 1. 🔴 Any metric in CONCERN range
-2. Days to L99 ≤ 30 (always in alerts if true)
-3. New milestone crossed this week (🎉 positive alert)
-4. 🟡 Multiple metrics simultaneously in WATCH range
-5. Waitlist growth declining WoW for 2+ consecutive weeks
-6. Referral rate dropping below 20% for new citizens
-7. No transactions recorded this week (if platform is live)
-8. Civilisation Fund contributions = $0 for the week (if platform is live)
+2. New milestone crossed this week (🎉 positive alert)
+3. 🟡 Multiple metrics simultaneously in WATCH range
+4. Waitlist growth declining WoW for 2+ consecutive weeks
+5. Referral rate dropping below 20% for new citizens
+6. No transactions recorded this week (if platform is live)
+7. Civilisation Fund contributions = $0 for the week (if platform is live)
 
 ---
 
@@ -315,7 +304,7 @@ IN$DEX QUICK BRIEF — [date]
   Citizens: [N] total · +[N] this week
   Transactions: [N] · $[X] volume
   Civilisation Fund: $[X] all-time
-  Days to L99: [N]
+  Launch date: TBA
   Status: [🟢 / 🟡 / 🔴]
   One thing: [single most important action]
 Standing by.
@@ -359,4 +348,4 @@ If you're not on the list yet: imagenationdex.com
 7. **DAY TO L99 can go negative** — if the date passes L99, report "L99 PASSED — [N] days since launch" and switch to post-launch tracking mode. Do not crash or show negative days.
 8. **Currency** — ALL values in USD ($) at $0.24 per INDX. Never AUD, never A$. Staking APY is in %, not a dollar amount.
 9. **"Social post" requests** — treat these as a Human Validation Zone (AJ reviews before posting). SIINDEX drafts. AJ signs off. SIINDEX never posts autonomously.
-10. **Platform is pre-launch** — until 24 February 2027, the `transactions` and `staking_positions` tables should be empty or contain test data only. The report should always acknowledge which phase the platform is in: "PRE-LAUNCH" or "LIVE".
+10. **Platform is pre-launch** — until public launch, the `transactions` and `staking_positions` tables should be empty or contain test data only. The report should always acknowledge which phase the platform is in: "PRE-LAUNCH" or "LIVE".

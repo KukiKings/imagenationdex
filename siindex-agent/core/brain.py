@@ -10,7 +10,7 @@ from typing import Optional, Generator
 
 import anthropic
 
-from core.indx   import SIINDEX_SYSTEM_PROMPT, get_grand_synchronicity_countdown, get_indx_price
+from core.indx   import SIINDEX_SYSTEM_PROMPT, LAUNCH_STATUS_TEXT, get_indx_price
 from core.memory import CitizenMemory
 
 BASE_DIR     = Path(__file__).resolve().parent.parent
@@ -42,13 +42,12 @@ class SIINDEXBrain:
 
     def _build_system_prompt(self) -> str:
         memory_context = self.memory.format_context()
-        countdown      = get_grand_synchronicity_countdown()
         price          = get_indx_price()
 
         live_context = (
             f"LIVE DATA:\n"
             f"- INDX price: ${price:.2f} USD\n"
-            f"- Grand Synchronicity countdown: {countdown['phrase']}\n"
+            f"- Launch status: {LAUNCH_STATUS_TEXT}\n"
         )
 
         full_context = memory_context + "\n\n" + live_context
@@ -103,7 +102,7 @@ class SIINDEXBrain:
         name = c.get("name") or "Citizen"
         prompt = (
             f"Give me a morning briefing. Keep it under 4 sentences. "
-            f"Include INDX price, my balance, Wisdom Score, and the Grand Synchronicity countdown. "
+            f"Include INDX price, my balance, and Wisdom Score. "
             f"Speak in your sovereign voice."
         )
         return self.think(prompt)

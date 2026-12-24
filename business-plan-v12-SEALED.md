@@ -85,7 +85,7 @@ IN$DEX is not a company, a DAO, or a protocol. It is a **self-sustaining digital
 | P13: Sovereignty Automation Army | SI Agents as a service | $20–$100/mo for premium agents |
 | P14: Sovereignty Development Engine | Component marketplace | 98/2 split on every component sale |
 
-**INDX Tokenomics (1B supply):**
+**INDX Tokenomics (100,000,000 supply):**
 - Governance — Wisdom-weighted voting
 - Access — Stake INDX for premium features
 - Value — Protocol fee buyback & burn

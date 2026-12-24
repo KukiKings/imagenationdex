@@ -21,7 +21,7 @@ For each mobile path SIINDEX names, each item gets one verdict, **supported**, *
 3. **Progressive KYC and attestation.** Whether progressive KYC or an SAS attestation can be linked to the phone-linked wallet. Report the linkage status only. An attestation valid for SIINDEX citizen status may be referenced for transfer limits.
 4. **Platform limits.** Known limitations on iOS compared with Android, and for a PWA.
 5. **December demo blockers.** Any blocker that would prevent a December demo of "send money abroad from phone, no seed phrase", each with its source.
-6. **Pacific and Cook Islands notes.** If the corridor involves the Cook Islands, Australia or New Zealand, flag it and note device or partner availability the sources show for those countries.
+6. **Pacific and Cook Islands notes.** If the corridor involves the Cook Islands or New Zealand, flag it and note device or partner availability the sources show for those countries.
 
 ## Primary sources
 

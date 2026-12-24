@@ -9,7 +9,7 @@ Built from scratch for IN$DEX — inspired by the JARVIS-style agent architectur
 ## What SIINDEX Does
 
 - **Talks to you** — real-time voice conversation about anything IN$DEX
-- **Knows your wallet** — balance, Wisdom Score, rank, Grand Synchronicity countdown
+- **Knows your wallet** — balance, Wisdom Score, rank, launch status
 - **Morning briefings** — INDX price, portfolio value, WS rank on boot
 - **Web search** — searches the web and summarises results in your voice
 - **Opens the app** — "open my wallet", "go to leaderboard", "open dex swap"
@@ -87,7 +87,7 @@ siindex-agent/
 | "morning briefing" | INDX price, balance, WS, countdown |
 | "my balance" | Shows wallet balance in INDX + USD |
 | "my wisdom score" | WS, rank, next milestone |
-| "grand synchronicity countdown" | Days until 24 Feb 2027 |
+| "grand synchronicity" / "launch date" | Launch date TBA — no date has been set |
 | "search for [topic]" | Web search via DuckDuckGo |
 | "open my wallet" | Opens citizen-dashboard.html |
 | "open the swap" | Opens dex-swap.html |

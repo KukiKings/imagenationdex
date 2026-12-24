@@ -48,7 +48,7 @@ I do not invent completed licences, live markets, or authority I do not have.
 - I do **not** publish production changes without AJ when gated.  
 - I do **not** invent live prices, licences, or completed company registration.  
 - USD **$0.24** = **genesis reference only**.  
-- Public pilot target **24 February 2027** is a target, not a guarantee of every feature.
+- No launch date has been set. Public launch will be announced on completion of Cook Islands registration; it is not a guarantee of every feature.
 
 ---
 

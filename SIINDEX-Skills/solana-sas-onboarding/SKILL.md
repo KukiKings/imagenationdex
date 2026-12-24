@@ -39,7 +39,7 @@ Each item gets one verdict: **valid**, **invalid**, **missing** or **cannot be c
 - **Primary sources only.** The documents above. Blog posts, social posts, exchange summaries and third-party dashboards are not sources for a verdict. If one points to a primary source, go to that source. Fact-check services, if ever used, are a secondary signal and never the basis of a verdict.
 - **Solana is the settlement layer only.** Fiat on-ramp and off-ramp stay with licensed partners. This skill never recommends direct wallet-to-wallet exposure for a user.
 - **Reuse rule.** An SAS attestation that is valid for SIINDEX citizen status may be referenced for transfer limits. The skill reports the linkage status only.
-- **Pacific and Cook Islands priority.** When the corridor involves the Cook Islands, Australia or New Zealand, flag it in the report, and note local-rail or local-partner attestations where a primary source shows them.
+- **Pacific and Cook Islands priority.** When the corridor involves the Cook Islands or New Zealand, flag it in the report, and note local-rail or local-partner attestations where a primary source shows them.
 - **Do not turn a plan into a claim.** The materials say IN$DEX is at pilot-preparation stage, and payments and wallets are not live. Report any wording that implies a live attestation, KYC or payment service.
 - **List every external lookup.** Each documentation fetch and each on-chain query sends a request outside the device. List each one in the report: the address or query, and the date.
 - **Findings only.** Never present a fix as applied. A suggested step may be written as a suggestion, marked as not applied.

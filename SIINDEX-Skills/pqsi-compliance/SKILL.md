@@ -1,6 +1,6 @@
 ---
 name: pqsi-compliance
-description: "SIINDEX PQSI Compliance — AML/KYC monitoring, transaction surveillance, jurisdiction flags, regulatory reporting, and compliance event logging for the IN$DEX Sovereign Network. Invoke when screening transactions for AML/CFT risk, generating regulatory reports, checking jurisdiction compliance, monitoring high-risk activity patterns, or logging compliance events.
+description: "SIINDEX PQSI Compliance — AML/KYC monitoring, transaction surveillance, jurisdiction flags, regulatory reporting, and compliance event logging for the IN$DEX Sovereign Network. Invoke when screening transactions for AML/CFT risk, generating regulatory reports, checking jurisdiction compliance, monitoring high-risk activity patterns, or logging compliance events. Triggers: 'compliance', 'AML', 'KYC', 'regulatory', 'jurisdiction', 'reporting', 'sanctions', 'suspicious transaction', 'compliance report', 'FinCEN'."
 version: "1.0.0"
 author: IN$DEX Civilisation Protocol
 license: Proprietary — IN$DEX Sovereign Network
